@@ -10,6 +10,8 @@ export function prettyDate(value) {
 }
 
 export function prNumber(url) {
+  const gl = /\/merge_requests\/(\d+)/.exec(String(url ?? ''));
+  if (gl) return `!${gl[1]}`;
   const m = /\/(?:pull|issues)\/(\d+)/.exec(String(url ?? ''));
   return m ? `#${m[1]}` : '';
 }

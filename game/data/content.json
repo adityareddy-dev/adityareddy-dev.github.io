@@ -1,24 +1,27 @@
 {
   "person": {
     "name": "Aditya Reddy",
-    "title": "Senior Software Engineer",
+    "title": "Senior Software Engineer · OpenTelemetry Browser Approver · IEEE Senior Member",
     "location": "Milwaukee, Wisconsin",
     "tagline": "Senior software engineer. I build and run production systems for companies where downtime has a dollar sign attached to it.",
     "email": "adityareddy.dev@gmail.com",
     "links": {
       "site": "https://adityareddy.dev",
       "github": "https://github.com/adityareddy-dev",
-      "linkedin": "https://linkedin.com/in/adityareddy-dev",
-      "npm": "https://www.npmjs.com/package/react-inp-blame"
+      "linkedin": "https://www.linkedin.com/in/adityareddy-dev",
+      "hackernoon": "https://hackernoon.com/u/adityareddy_dev",
+      "gitlab": "https://gitlab.com/adityareddy.dev",
+      "x": "https://x.com/adityareddydev",
+      "scholar": "https://scholar.google.com/citations?user=eOsQZAwAAAAJ",
+      "npm": "https://www.npmjs.com/~adityareddy1231"
     }
   },
   "about": [
     "Right now I lead observability for a major application rebuild at Northwestern Mutual. The legacy and rebuilt stacks run side by side, and the monitoring has to referee between them fairly or the comparison is worthless. I defined the SLI framework the stakeholders signed off on, and moved measurement to the gateway instead of trusting what each application reports about itself. The backends there are Spring Boot in Kotlin, Spring Boot in Java and Node.js in TypeScript, so I end up in all three, plus the React on top.",
     "Before that I was a core engineer on straight-through processing of insurance applications: 16 Node microservices, 3 React apps, an event-driven architecture on AWS. I took the team's DevSecOps role cause someone had to, and it turned out I liked the pipelines as much as the product. PagerDuty on-call too. You should carry the pager for what you build though.",
-    "Nine years in software, seven of them building and operating production web systems in the US, across financial services, healthcare and retail supply chain.",
-    "OpenTelemetry Browser's November 11 release (https://github.com/open-telemetry/opentelemetry-browser/pull/554) shipped my fix (https://github.com/open-telemetry/opentelemetry-browser/pull/540) that times events from each entry's start time. I reviewed and approved the new browser-api package (https://github.com/open-telemetry/opentelemetry-browser/pull/552) it introduced.",
-    "Google's Firebase JS SDK started depending on OpenTelemetry Browser on November 2 through Crashlytics, and weekly downloads of browser-instrumentation (https://www.npmjs.com/package/@opentelemetry/browser-instrumentation) jumped to 840,000. I tracked the jump down to Firebase, 814k of it was their pinned 0.6.0. At the November 12 Browser SIG, Chris Chestnut from Firebase presented the Crashlytics launch, installs included. They're doing their own move to OpenTelemetry JS 3.0 though, so I closed my upgrade PR (https://github.com/firebase/firebase-js-sdk/pull/10612).",
-    "On the Grafana side, my Mimir mixin change (https://github.com/grafana/mimir/pull/17189) in Jsonnet merged, so did two k6 browser fixes in Go and text masking for Faro's session replay (https://github.com/grafana/faro-web-sdk/pull/2362). Two Alloy changes in Go (https://github.com/grafana/alloy/pull/7618) are still in review."
+    "My open source work is personal and done on my own time. I'm an approver on OpenTelemetry Browser, an IEEE Senior Member (elevated November 24, 2026), an OpenTelemetry Certified Associate, a W3C WICG participant and a GitLab Level 3 Contributor. Across GitHub and GitLab I have over 175 merged pull and merge requests, including 70 in OpenTelemetry, 34 in GitLab, 16 in Prometheus community Helm charts, eight in Google's web-vitals, eight in Elastic and six across Grafana (Alloy, Mimir, k6 and Faro).",
+    "OpenTelemetry JavaScript (GHSA-qmwq-c476-x7q2) and OpenReplay (GHSA-vpwr-vg4j-qx73, critical, and GHSA-jr4f-2fpr-j3pj) have published three security advisories crediting me as reporter. In November 2026 HackerNoon published five of my stories and ranked me #9 Top Writer in Engineering and #2 in AI and ML.",
+    "Nine years in software, seven of them building and operating production web systems in the US, across financial services, healthcare and retail supply chain."
   ],
   "story": [
     {
@@ -152,22 +155,39 @@
   ],
   "projects": [
     {
+      "name": "System Designer",
+      "summary": "A free, open-source browser game for practicing system design. Pick a problem, draw the back end from 99 parts, then watch a simulated day of traffic hit it with flash crowds, outages and retry storms.",
+      "url": "https://github.com/adityareddy-dev/system-designer",
+      "demo": "https://systemdesigner.io",
+      "stats": {
+        "problems": 82,
+        "industries": 15,
+        "lessons": 41,
+        "githubStars": 6,
+        "license": "MIT"
+      },
+      "highlights": [
+        "Scores uptime, speed, data safety and monthly cost out of 1,000 and explains every number in plain words.",
+        "82 problems across 15 industries, 41 short lessons, Learn, Practice, Challenge and Sandbox modes.",
+        "Free, MIT licensed and playable as a guest with no sign-up required."
+      ]
+    },
+    {
       "name": "Desk Studio",
       "summary": "A design studio inside the coding agent you already use. Ask for a launch card or a brand kit in plain words, and a small team of model desks makes it, scores it and signs it off.",
       "url": "https://github.com/adityareddy-dev/deskstudio",
       "demo": "https://deskstudio.ai",
       "stats": {
-        "npmVersion": "1.1.0",
+        "npmVersion": "1.1.1",
         "firstPublished": "2026-10-19",
-        "githubStars": 43,
+        "githubStars": 49,
         "license": "MIT"
       },
       "highlights": [
+        "Featured as HackerNoon's Homepage Top Story Lede on November 14, 2026.",
         "A Claude Code plugin, and one npx command for Codex, Cursor, Gemini CLI, Copilot, Windsurf and OpenCode.",
         "Each job is routed by cost: three roughs on Sonnet, the pick on Opus, polish on Haiku, then a proof step with no model at all.",
-        "Every job leaves a note with who did what, the scores and the cost. A chart costs under a dollar, a full brand kit about ten.",
-        "Runs on your machine through the CLI you're already signed in to.",
-        "The studio designed its own brand kit, which is either a good sign or a conflict of interest."
+        "Every job leaves a note with who did what, the scores and the cost. Runs locally on your machine."
       ]
     },
     {
@@ -180,34 +200,385 @@
         "npmReleases": 20,
         "firstPublished": "2026-09-17",
         "githubStars": 35,
-        "mergedPullRequests": 79,
         "dependencies": 0,
         "license": "MIT"
       },
       "highlights": [
-        "Which React component made this interaction slow. Joins Event Timing and Long Animation Frames to the React fiber tree.",
+        "Joins browser Event Timing and Long Animation Frames data to React's fiber tree.",
         "Writes a plain-language verdict for each slow click, tap or key press, and adds tracks to Chrome's Performance panel.",
-        "Setups for Next.js 14.2 or later and Vite, plus React Router, Remix, TanStack Start and Astro.",
-        "Zero dependencies.",
-        "On four open-source apps, built with and without it, INP did not move on any of them.",
-        "Everything in the demo is slow on purpose, which is the only time I will ever say that about my code."
+        "Zero dependencies. Setups for Next.js 14.2+, Vite, React Router, Remix, TanStack Start and Astro.",
+        "Featured in HackerNoon's Engineering newsletter and Tech Brief Podcast in November 2026."
+      ]
+    },
+    {
+      "name": "otel-js-upgrade",
+      "summary": "Preview and apply OpenTelemetry JavaScript migrations with reviewable diffs, flagging changes that need manual review.",
+      "url": "https://github.com/adityareddy-dev/otel-js-upgrade",
+      "demo": "https://www.npmjs.com/package/otel-js-upgrade",
+      "stats": {
+        "npmVersion": "0.2.0",
+        "firstPublished": "2026-10-08",
+        "githubStars": 3,
+        "license": "MIT"
+      },
+      "highlights": [
+        "Run with npx otel-js-upgrade 3 to rewrite OpenTelemetry JS 2.x setups for SDK 3.0.",
+        "Listed under Tooling by o11y.news on October 19, 2026."
+      ]
+    },
+    {
+      "name": "otel-cluster-metrics",
+      "summary": "Cumulative OpenTelemetry metrics from Node.js cluster workers aggregated through one Prometheus endpoint.",
+      "url": "https://github.com/adityareddy-dev/otel-cluster-metrics",
+      "demo": "https://grafana.com/grafana/dashboards/26076/",
+      "stats": {
+        "npmVersion": "0.1.0",
+        "firstPublished": "2026-10-28",
+        "license": "MIT"
+      },
+      "highlights": [
+        "Fixes the classic Node cluster scrape bug where Prometheus hits a different worker each scrape and overcounts resets.",
+        "Published on npm as @adityareddy-dev/otel-cluster-metrics with companion Grafana dashboard 26076."
       ]
     },
     {
       "name": "adityareddy.dev",
-      "summary": "The scroll film that used to be the front page, now at /about-me. Static, no build step, one HTML file.",
+      "summary": "A 3D day-in-the-life browser game where my resume lives in the phone, plus the scroll film at /about-me and this plain page.",
       "url": "https://github.com/adityareddy-dev/adityareddy-dev.github.io",
       "demo": "https://adityareddy.dev/about-me/",
       "stats": {},
       "highlights": [
-        "Served by GitHub Pages from main at adityareddy.dev.",
-        "A particle film on a canvas that plays as you scroll.",
-        "Falls back to a static stacked page with no JavaScript or with reduced motion turned on."
+        "Built on Cloudflare Pages from main with no build step.",
+        "Falls back to a static stacked page with no JavaScript or reduced motion enabled."
       ]
     }
   ],
   "contributions": {
     "merged": [
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Explain quick-action failures in issue note responses",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272497",
+        "date": "2026-11-30"
+      },
+      {
+        "repo": "nodejs/node",
+        "title": "doc: point require.extensions users to customization hooks",
+        "url": "https://github.com/nodejs/node/pull/67243",
+        "date": "2026-11-28"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Keep package cleanup running after a policy fails",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272505",
+        "date": "2026-11-27"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Add remaining repository User Timings",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271580",
+        "date": "2026-11-27"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-collector",
+        "title": "[cmd/mdatagen] Require README status section markers",
+        "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16193",
+        "date": "2026-11-25"
+      },
+      {
+        "repo": "elastic/kibana",
+        "title": "[Console] Preserve autocomplete context after comments",
+        "url": "https://github.com/elastic/kibana/pull/303070",
+        "date": "2026-11-25"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-js-contrib",
+        "title": "chore(auto-instrumentations-web): soft-deprecate web metapackage",
+        "url": "https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3833",
+        "date": "2026-11-25"
+      },
+      {
+        "repo": "grafana/alloy",
+        "title": "feat: Add goroutine stack traces to support bundles",
+        "url": "https://github.com/grafana/alloy/pull/7629",
+        "date": "2026-11-25"
+      },
+      {
+        "repo": "gitlab-org/gitlab-services/design.gitlab.com",
+        "title": "Document how the spinner handles reduced motion",
+        "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/merge_requests/6760",
+        "date": "2026-11-25"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Hide work item status when the namespace cannot use it",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271112",
+        "date": "2026-11-25"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-genai",
+        "title": "Update Groq reference token metrics",
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/680",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-genai",
+        "title": "Clarify finish reasons for caller-closed streams",
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/678",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-ecosystem-explorer",
+        "title": "Add events to the Java agent list page badges and filter",
+        "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/pull/1443",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "remix-run/react-router",
+        "title": "fix(dev): allow React Refresh runtime in web workers",
+        "url": "https://github.com/remix-run/react-router/pull/15635",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "aws-observability/aws-otel-community",
+        "title": "Fix peer requests in the JavaScript sample",
+        "url": "https://github.com/aws-observability/aws-otel-community/pull/1395",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Name the secret in Secrets Manager job error samples",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272889",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Document Geo asset 404s during upgrades",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272285",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Reject unavailable statuses in the status quick action",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/270945",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Localize work item lifecycle error messages",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271305",
+        "date": "2026-11-23"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Preload NuGet dependency link metadata",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271304",
+        "date": "2026-11-23"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Add namespace to the ComplianceFramework GraphQL type",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269077",
+        "date": "2026-11-23"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Warn about gaps in offline import batch files",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271926",
+        "date": "2026-11-22"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions",
+        "title": "semconv: deprecate session and app in core",
+        "url": "https://github.com/open-telemetry/semantic-conventions/pull/4306",
+        "date": "2026-11-21"
+      },
+      {
+        "repo": "getsentry/sentry-javascript",
+        "title": "feat(node): add ClickHouse instrumentation",
+        "url": "https://github.com/getsentry/sentry-javascript/pull/26211",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-ecosystem-explorer",
+        "title": "Show Java agent events on instrumentation pages",
+        "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/pull/1437",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "docs(document-load): show the b3 meta tag in the README",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/574",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "marcelscruz/dev-resources",
+        "title": "Add System Designer",
+        "url": "https://github.com/marcelscruz/dev-resources/pull/1580",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-python-contrib",
+        "title": "opentelemetry-distro: test default logs exporter",
+        "url": "https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5179",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-js-contrib",
+        "title": "chore(instrumentation-user-interaction): deprecate legacy instrumentation",
+        "url": "https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3877",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Pluralize direct transfer collection labels",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272511",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-lambda",
+        "title": "feat(nodejs): switch the layer to NodeSDK and OTel JS SDK 3",
+        "url": "https://github.com/open-telemetry/opentelemetry-lambda/pull/2749",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "feat(document-load): join the server trace from meta tags",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/564",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry.io",
+        "title": "docs: add Web client-apps guide",
+        "url": "https://github.com/open-telemetry/opentelemetry.io/pull/12117",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-demo",
+        "title": "feat(fraud-detection): record order and sales metrics",
+        "url": "https://github.com/open-telemetry/opentelemetry-demo/pull/4233",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "fix(sdk): keep the registered diag logger",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/566",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "gitlab-org/ruby/gems/gitlab-glfm-markdown",
+        "title": "Add fragment IDs to description list terms",
+        "url": "https://gitlab.com/gitlab-org/ruby/gems/gitlab-glfm-markdown/-/merge_requests/157",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Extract shared user profile layout",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269075",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Sort saved views by name with natural sort",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269072",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions",
+        "title": "semconv: deprecate device in core",
+        "url": "https://github.com/open-telemetry/semantic-conventions/pull/4308",
+        "date": "2026-11-18"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-genai",
+        "title": "reference: update conformance runner pin",
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/702",
+        "date": "2026-11-18"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Clarify model allowlist component names",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267904",
+        "date": "2026-11-18"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Move the iteration popover query into EE",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267893",
+        "date": "2026-11-18"
+      },
+      {
+        "repo": "nodejs/doc-kit",
+        "title": "react: use link colors for inline type annotations",
+        "url": "https://github.com/nodejs/doc-kit/pull/1245",
+        "date": "2026-11-17"
+      },
+      {
+        "repo": "w3c/largest-contentful-paint",
+        "title": "docs: add an explainer for calculating LCP",
+        "url": "https://github.com/w3c/largest-contentful-paint/pull/179",
+        "date": "2026-11-17"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-sql-exporter] Use the stable disruption budget API",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7495",
+        "date": "2026-11-17"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "fix(instrumentation): preserve console Error details",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/491",
+        "date": "2026-11-17"
+      },
+      {
+        "repo": "grafana/k6",
+        "title": "Check same-document navigation results",
+        "url": "https://github.com/grafana/k6/pull/6577",
+        "date": "2026-11-16"
+      },
+      {
+        "repo": "mdn/content",
+        "title": "Fix LayoutShiftAttribution examples",
+        "url": "https://github.com/mdn/content/pull/46372",
+        "date": "2026-11-16"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load the GitLab Credits dashboard apps",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269715",
+        "date": "2026-11-16"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load the SAML reload modal",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267749",
+        "date": "2026-11-16"
+      },
+      {
+        "repo": "w3c/event-timing",
+        "title": "Explain how to compute INP from Event Timing",
+        "url": "https://github.com/w3c/event-timing/pull/175",
+        "date": "2026-11-13"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-sql-exporter] Roll pods when config changes",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7494",
+        "date": "2026-11-13"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Load the Duo UI config only in EE",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269711",
+        "date": "2026-11-13"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Put mise shims first for component builds",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269079",
+        "date": "2026-11-13"
+      },
       {
         "repo": "micrometer-metrics/micrometer",
         "title": "Document LoggingMeterRegistry",
@@ -251,21 +622,33 @@
         "date": "2026-11-12"
       },
       {
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load emoji rendering code",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269712",
+        "date": "2026-11-12"
+      },
+      {
         "repo": "vercel/next.js",
         "title": "docs: explain complementary Web Vitals and custom metrics APIs",
         "url": "https://github.com/vercel/next.js/pull/98968",
         "date": "2026-11-11"
       },
       {
-        "repo": "open-telemetry/semantic-conventions-conformance",
-        "title": "Cache coverage models for --registry dirs by content",
-        "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/467",
-        "date": "2026-11-10"
+        "repo": "gitlab-org/gitlab",
+        "title": "Match the design toolbar to-do button size",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267887",
+        "date": "2026-11-11"
       },
       {
         "repo": "open-telemetry/semantic-conventions-conformance",
         "title": "Record contract semantic checks as conformance findings",
         "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/482",
+        "date": "2026-11-10"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-conformance",
+        "title": "Cache coverage models for --registry dirs by content",
+        "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/467",
         "date": "2026-11-10"
       },
       {
@@ -278,6 +661,24 @@
         "repo": "grafana/k6",
         "title": "fix(browser): Keep context pages in attachment order",
         "url": "https://github.com/grafana/k6/pull/6637",
+        "date": "2026-11-10"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Match draft quick action messages to the menu toast",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269080",
+        "date": "2026-11-10"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Preserve pipeline list pagination in the URL",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267895",
+        "date": "2026-11-10"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Show fork synchronization errors",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267869",
         "date": "2026-11-10"
       },
       {
@@ -300,14 +701,14 @@
       },
       {
         "repo": "PostHog/posthog-js",
-        "title": "fix(replay): skip mutation operations with invalid parents",
-        "url": "https://github.com/PostHog/posthog-js/pull/5559",
+        "title": "perf(replay): collapse repeated buffered text mutations",
+        "url": "https://github.com/PostHog/posthog-js/pull/5546",
         "date": "2026-11-09"
       },
       {
         "repo": "PostHog/posthog-js",
-        "title": "perf(replay): collapse repeated buffered text mutations",
-        "url": "https://github.com/PostHog/posthog-js/pull/5546",
+        "title": "fix(replay): skip mutation operations with invalid parents",
+        "url": "https://github.com/PostHog/posthog-js/pull/5559",
         "date": "2026-11-09"
       },
       {
@@ -332,6 +733,18 @@
         "repo": "elastic/apm-agent-rum-js",
         "title": "docs(rum): document clearing user context",
         "url": "https://github.com/elastic/apm-agent-rum-js/pull/1817",
+        "date": "2026-11-09"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load the EE trial banner",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267748",
+        "date": "2026-11-09"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Clear stale inline blame loading and response state",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267705",
         "date": "2026-11-09"
       },
       {
@@ -443,6 +856,18 @@
         "date": "2026-11-06"
       },
       {
+        "repo": "gitlab-org/gitlab",
+        "title": "Add repository first-content User Timings",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267455",
+        "date": "2026-11-06"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Stop loading Monaco on the dependency firewall dashboard",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267453",
+        "date": "2026-11-06"
+      },
+      {
         "repo": "open-telemetry/semantic-conventions-conformance",
         "title": "Preserve span and metric refinement attributes in coverage",
         "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/446",
@@ -497,6 +922,18 @@
         "date": "2026-11-05"
       },
       {
+        "repo": "grafana/faro-web-sdk",
+        "title": "feat(replay): expose custom text masking",
+        "url": "https://github.com/grafana/faro-web-sdk/pull/2362",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "GoogleChrome/web-vitals",
+        "title": "Never report a negative INP totalPaintDuration",
+        "url": "https://github.com/GoogleChrome/web-vitals/pull/815",
+        "date": "2026-11-04"
+      },
+      {
         "repo": "open-telemetry/semantic-conventions-client-side",
         "title": "semconv: pin enduser dependency to core v1.45.0",
         "url": "https://github.com/open-telemetry/semantic-conventions-client-side/pull/49",
@@ -527,27 +964,9 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "PostHog/posthog-js",
-        "title": "fix(replay): preserve CSS URL fragments",
-        "url": "https://github.com/PostHog/posthog-js/pull/5541",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "grafana/faro-web-sdk",
-        "title": "feat(replay): expose custom text masking",
-        "url": "https://github.com/grafana/faro-web-sdk/pull/2362",
-        "date": "2026-11-04"
-      },
-      {
         "repo": "elastic/kibana",
         "title": "[Fleet] Preserve integration conditions when copying",
         "url": "https://github.com/elastic/kibana/pull/303053",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "elastic/kibana",
-        "title": "[Fleet] Show edit context from Installed integrations",
-        "url": "https://github.com/elastic/kibana/pull/303069",
         "date": "2026-11-04"
       },
       {
@@ -557,15 +976,21 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-fastly-exporter] Quote option arguments safely",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7486",
+        "repo": "elastic/kibana",
+        "title": "[Fleet] Show edit context from Installed integrations",
+        "url": "https://github.com/elastic/kibana/pull/303069",
         "date": "2026-11-04"
       },
       {
-        "repo": "GoogleChrome/web-vitals",
-        "title": "Never report a negative INP totalPaintDuration",
-        "url": "https://github.com/GoogleChrome/web-vitals/pull/815",
+        "repo": "PostHog/posthog-js",
+        "title": "fix(replay): preserve CSS URL fragments",
+        "url": "https://github.com/PostHog/posthog-js/pull/5541",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-fastly-exporter] Quote option arguments safely",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7486",
         "date": "2026-11-04"
       },
       {
@@ -617,12 +1042,6 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[kube-state-metrics] Default to Linux nodes",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7483",
-        "date": "2026-11-04"
-      },
-      {
         "repo": "open-telemetry/semantic-conventions-conformance",
         "title": "Include entity changes in report summaries",
         "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/447",
@@ -632,6 +1051,12 @@
         "repo": "open-telemetry/semantic-conventions-conformance",
         "title": "Add JavaScript OpenAI and Vercel AI SDK conformance scenarios",
         "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/379",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Track Blame opens from the mobile file actions menu",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267884",
         "date": "2026-11-04"
       },
       {
@@ -662,6 +1087,12 @@
         "repo": "open-telemetry/semantic-conventions-conformance",
         "title": "genai: cover native Pydantic AI metrics",
         "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/435",
+        "date": "2026-11-03"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Load find-and-replace only when enabled",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267590",
         "date": "2026-11-03"
       },
       {
@@ -791,6 +1222,12 @@
         "date": "2026-10-16"
       },
       {
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "fix(user-action): capture middle clicks and right context menus",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/448",
+        "date": "2026-10-15"
+      },
+      {
         "repo": "GoogleChrome/web-vitals",
         "title": "Report pending INP entries when the page hides before idle processing",
         "url": "https://github.com/GoogleChrome/web-vitals/pull/809",
@@ -800,12 +1237,6 @@
         "repo": "mdn/content",
         "title": "Fix InteractionContentfulPaint examples and soft navigation interactionId summary",
         "url": "https://github.com/mdn/content/pull/46158",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-browser",
-        "title": "fix(user-action): capture middle clicks and right context menus",
-        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/448",
         "date": "2026-10-15"
       },
       {
@@ -833,15 +1264,15 @@
         "date": "2026-10-13"
       },
       {
-        "repo": "open-telemetry/opentelemetry-browser",
-        "title": "fix(user-action): count every sibling in the css selector's nth-child",
-        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/467",
-        "date": "2026-10-08"
-      },
-      {
         "repo": "open-telemetry/opentelemetry-js",
         "title": "refactor(sdk-trace, sdk-logs): remove the pagehide listener",
         "url": "https://github.com/open-telemetry/opentelemetry-js/pull/7153",
+        "date": "2026-10-08"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "fix(user-action): count every sibling in the css selector's nth-child",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/467",
         "date": "2026-10-08"
       },
       {
@@ -870,23 +1301,161 @@
       },
       {
         "repo": "open-telemetry/opentelemetry-helm-charts",
+        "title": "fix(opentelemetry-operator): make the metrics helm test honour manage…",
+        "url": "https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2423",
+        "date": "2026-10-01"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-helm-charts",
         "title": "fix(opentelemetry-collector): fail when both event presets are enabled",
         "url": "https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2421",
         "date": "2026-10-01"
       },
       {
-        "repo": "open-telemetry/opentelemetry-helm-charts",
-        "title": "fix(opentelemetry-operator): make the metrics helm test honour manage…",
-        "url": "https://github.com/open-telemetry/opentelemetry-helm-charts/pull/2423",
-        "date": "2026-10-01"
+        "repo": "adityareddy.dev/expense-calculator",
+        "title": "Changed number of transactions to 6",
+        "url": "https://gitlab.com/adityareddy.dev/expense-calculator/-/merge_requests/1",
+        "date": "2022-08-29"
       }
     ],
     "open": [
       {
-        "repo": "open-telemetry/opentelemetry-browser",
-        "title": "feat(document-load): join the server trace from meta tags",
-        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/564",
-        "date": "2026-11-13"
+        "repo": "gitlab-org/gitlab",
+        "title": "Remove writes to old_status_role on custom status mappings",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/275745",
+        "date": "2026-11-30"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry.io",
+        "title": "Show how to collect Web Vitals in the Web guide",
+        "url": "https://github.com/open-telemetry/opentelemetry.io/pull/12906",
+        "date": "2026-11-29"
+      },
+      {
+        "repo": "helm/helm",
+        "title": "fix(values): replace \"table\" with \"map\" in coalesce warnings",
+        "url": "https://github.com/helm/helm/pull/32961",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Share the project full path wrapper in generated route helpers",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273822",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Reuse the NuGet metadata preload in package details",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273814",
+        "date": "2026-11-24"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-demo",
+        "title": "feat(frontend): add opt-in storefront assistant panel",
+        "url": "https://github.com/open-telemetry/opentelemetry-demo/pull/4342",
+        "date": "2026-11-23"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-conformance",
+        "title": "browser: add a conformance runner package",
+        "url": "https://github.com/open-telemetry/semantic-conventions-conformance/pull/503",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-python",
+        "title": "opentelemetry-sdk: cover logs and protocol cases in TestExporterNames",
+        "url": "https://github.com/open-telemetry/opentelemetry-python/pull/5947",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "donnemartin/system-design-primer",
+        "title": "Add a notification service question",
+        "url": "https://github.com/donnemartin/system-design-primer/pull/1441",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "mohllal/high-level-design-interview-prep",
+        "title": "Add System Designer",
+        "url": "https://github.com/mohllal/high-level-design-interview-prep/pull/3",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "harmenx/awesome-faang",
+        "title": "Add System Designer",
+        "url": "https://github.com/harmenx/awesome-faang/pull/8",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "ashishps1/awesome-system-design-resources",
+        "title": "Add System Designer as a system design practice resource",
+        "url": "https://github.com/ashishps1/awesome-system-design-resources/pull/70",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-lambda",
+        "title": "fix(nodejs): give configureMeter the default OTLP reader again",
+        "url": "https://github.com/open-telemetry/opentelemetry-lambda/pull/2769",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load popover components on interaction",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272884",
+        "date": "2026-11-20"
+      },
+      {
+        "repo": "gitlab-org/modelops/applied-ml/code-suggestions/ai-assist",
+        "title": "fix(developer): escape referential user mentions",
+        "url": "https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8149",
+        "date": "2026-11-19"
+      },
+      {
+        "repo": "helm/helm-www",
+        "title": "blog: what helm uninstall --cascade orphan keeps",
+        "url": "https://github.com/helm/helm-www/pull/2369",
+        "date": "2026-11-18"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Add blob download timeout to Geo site form",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271927",
+        "date": "2026-11-17"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Show categorized emoji autocomplete in both editors",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271925",
+        "date": "2026-11-17"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Add a compliance control for the default branch name",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271306",
+        "date": "2026-11-16"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Scope Admin Data Management list bundle to index action",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271303",
+        "date": "2026-11-16"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Skip the guest access level filter in package finders",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271113",
+        "date": "2026-11-14"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Standalone Admin Orbit settings bundle",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271106",
+        "date": "2026-11-14"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Use safe_format in compliance export emails",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271079",
+        "date": "2026-11-14"
       },
       {
         "repo": "open-telemetry/opentelemetry-browser",
@@ -901,15 +1470,21 @@
         "date": "2026-11-12"
       },
       {
-        "repo": "open-telemetry/opentelemetry-lambda",
-        "title": "feat(nodejs): switch the layer to NodeSDK and OTel JS SDK 3",
-        "url": "https://github.com/open-telemetry/opentelemetry-lambda/pull/2749",
-        "date": "2026-11-10"
+        "repo": "gitlab-org/gitlab",
+        "title": "Use structured fields in service logs",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/270231",
+        "date": "2026-11-12"
       },
       {
         "repo": "GoogleChrome/web-vitals",
         "title": "Don't count INP scripts during style and layout twice",
         "url": "https://github.com/GoogleChrome/web-vitals/pull/825",
+        "date": "2026-11-10"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load the profile billing pricing app",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269710",
         "date": "2026-11-10"
       },
       {
@@ -919,15 +1494,27 @@
         "date": "2026-11-09"
       },
       {
-        "repo": "open-telemetry/semantic-conventions-genai",
-        "title": "reference: update conformance runner pin",
-        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/702",
+        "repo": "gitlab-org/gitlab-runner",
+        "title": "Include secret name in secret resolution errors",
+        "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/7811",
         "date": "2026-11-09"
       },
       {
-        "repo": "getsentry/sentry-javascript",
-        "title": "feat(node): add ClickHouse instrumentation",
-        "url": "https://github.com/getsentry/sentry-javascript/pull/26211",
+        "repo": "gitlab-org/gitlab",
+        "title": "Stop Duo Developer from pinging users it only refers to",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269076",
+        "date": "2026-11-09"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Preserve upstream Last-Modified in Maven virtual registry",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269074",
+        "date": "2026-11-09"
+      },
+      {
+        "repo": "gitlab-org/gitlab",
+        "title": "Rename merge request IID input in CreateWorkflowService",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269071",
         "date": "2026-11-09"
       },
       {
@@ -943,6 +1530,30 @@
         "date": "2026-11-07"
       },
       {
+        "repo": "grafana/tempo",
+        "title": "chore: add multi-tenancy examples for teams and customers",
+        "url": "https://github.com/grafana/tempo/pull/8349",
+        "date": "2026-11-06"
+      },
+      {
+        "repo": "dequelabs/axe-core",
+        "title": "fix(text): ignore fully transparent label text",
+        "url": "https://github.com/dequelabs/axe-core/pull/5527",
+        "date": "2026-11-06"
+      },
+      {
+        "repo": "ClickHouse/ClickStack",
+        "title": "fix: skip exhausted search windows",
+        "url": "https://github.com/ClickHouse/ClickStack/pull/3587",
+        "date": "2026-11-06"
+      },
+      {
+        "repo": "lit/lit",
+        "title": "Warn when HTML and SVG templates use the wrong namespace",
+        "url": "https://github.com/lit/lit/pull/5425",
+        "date": "2026-11-06"
+      },
+      {
         "repo": "vitejs/vite",
         "title": "fix(css): resolve composed module asset URLs (fix #15410)",
         "url": "https://github.com/vitejs/vite/pull/24008",
@@ -955,57 +1566,15 @@
         "date": "2026-11-06"
       },
       {
-        "repo": "dequelabs/axe-core",
-        "title": "fix(text): ignore fully transparent label text",
-        "url": "https://github.com/dequelabs/axe-core/pull/5527",
-        "date": "2026-11-06"
-      },
-      {
-        "repo": "lit/lit",
-        "title": "Warn when HTML and SVG templates use the wrong namespace",
-        "url": "https://github.com/lit/lit/pull/5425",
-        "date": "2026-11-06"
-      },
-      {
-        "repo": "ClickHouse/ClickStack",
-        "title": "fix: skip exhausted search windows",
-        "url": "https://github.com/ClickHouse/ClickStack/pull/3587",
-        "date": "2026-11-06"
-      },
-      {
         "repo": "WICG/soft-navigations",
         "title": "Clarify navigationId grouping",
         "url": "https://github.com/WICG/soft-navigations/pull/94",
         "date": "2026-11-06"
       },
       {
-        "repo": "grafana/tempo",
-        "title": "chore: add multi-tenancy examples for teams and customers",
-        "url": "https://github.com/grafana/tempo/pull/8349",
-        "date": "2026-11-06"
-      },
-      {
-        "repo": "radix-ui/primitives",
-        "title": "ToggleGroup: keep the single-selection story controlled",
-        "url": "https://github.com/radix-ui/primitives/pull/4272",
-        "date": "2026-11-05"
-      },
-      {
-        "repo": "aws-observability/aws-otel-community",
-        "title": "Fix peer requests in the JavaScript sample",
-        "url": "https://github.com/aws-observability/aws-otel-community/pull/1395",
-        "date": "2026-11-05"
-      },
-      {
-        "repo": "helm/helm",
-        "title": "fix(values): read local filenames with invalid URL escapes",
-        "url": "https://github.com/helm/helm/pull/32852",
-        "date": "2026-11-05"
-      },
-      {
-        "repo": "aws-observability/aws-rum-web",
-        "title": "fix: keep rrweb replay types out of public declarations",
-        "url": "https://github.com/aws-observability/aws-rum-web/pull/923",
+        "repo": "open-telemetry/weaver",
+        "title": "Warn on malformed markdown snippet markers",
+        "url": "https://github.com/open-telemetry/weaver/pull/1889",
         "date": "2026-11-05"
       },
       {
@@ -1015,9 +1584,9 @@
         "date": "2026-11-05"
       },
       {
-        "repo": "open-telemetry/weaver",
-        "title": "Warn on malformed markdown snippet markers",
-        "url": "https://github.com/open-telemetry/weaver/pull/1889",
+        "repo": "helm/helm",
+        "title": "fix(values): read local filenames with invalid URL escapes",
+        "url": "https://github.com/helm/helm/pull/32852",
         "date": "2026-11-05"
       },
       {
@@ -1027,15 +1596,15 @@
         "date": "2026-11-05"
       },
       {
-        "repo": "aws-observability/aws-otel-js-instrumentation",
-        "title": "fix: avoid repeated AgentCore IDs after snapshot restore",
-        "url": "https://github.com/aws-observability/aws-otel-js-instrumentation/pull/587",
+        "repo": "radix-ui/primitives",
+        "title": "ToggleGroup: keep the single-selection story controlled",
+        "url": "https://github.com/radix-ui/primitives/pull/4272",
         "date": "2026-11-05"
       },
       {
-        "repo": "nodejs/doc-kit",
-        "title": "react: use link colors for inline type annotations",
-        "url": "https://github.com/nodejs/doc-kit/pull/1245",
+        "repo": "aws-observability/aws-rum-web",
+        "title": "fix: keep rrweb replay types out of public declarations",
+        "url": "https://github.com/aws-observability/aws-rum-web/pull/923",
         "date": "2026-11-05"
       },
       {
@@ -1045,15 +1614,15 @@
         "date": "2026-11-05"
       },
       {
-        "repo": "rrweb-io/rrweb",
-        "title": "fix(replay): keep autocomplete disabled after attribute mutations",
-        "url": "https://github.com/rrweb-io/rrweb/pull/2004",
-        "date": "2026-11-05"
-      },
-      {
         "repo": "microsoft/ApplicationInsights-JS",
         "title": "docs: clarify lifecycle registration fallbacks",
         "url": "https://github.com/microsoft/ApplicationInsights-JS/pull/2796",
+        "date": "2026-11-05"
+      },
+      {
+        "repo": "rrweb-io/rrweb",
+        "title": "fix(replay): keep autocomplete disabled after attribute mutations",
+        "url": "https://github.com/rrweb-io/rrweb/pull/2004",
         "date": "2026-11-05"
       },
       {
@@ -1075,81 +1644,9 @@
         "date": "2026-11-05"
       },
       {
-        "repo": "open-telemetry/opentelemetry-collector",
-        "title": "[config/confighttp] Preserve the connection remote address",
-        "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16305",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "helm/helm-www",
-        "title": "docs: explain Helm 3 resource upgrade behavior",
-        "url": "https://github.com/helm/helm-www/pull/2342",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions",
-        "title": "semconv: deprecate device in core",
-        "url": "https://github.com/open-telemetry/semantic-conventions/pull/4308",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions-client-side",
-        "title": "semconv: migrate device namespace",
-        "url": "https://github.com/open-telemetry/semantic-conventions-client-side/pull/51",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "w3c/largest-contentful-paint",
-        "title": "docs: explain how to calculate LCP",
-        "url": "https://github.com/w3c/largest-contentful-paint/pull/179",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "nodejs/undici",
-        "title": "fix(fetch): record first interim response start in resource timing",
-        "url": "https://github.com/nodejs/undici/pull/6159",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "helm/helm-www",
-        "title": "docs: use Helm 4 postrenderer plugin names in the advanced guide",
-        "url": "https://github.com/helm/helm-www/pull/2337",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "helm/helm-www",
-        "title": "docs: update values tutorial for Helm 4",
-        "url": "https://github.com/helm/helm-www/pull/2336",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-statsd-exporter] Honor revision history limits",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7498",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-sql-exporter] Use the stable disruption budget API",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7495",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-sql-exporter] Roll pods when config changes",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7494",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "helm/helm-www",
-        "title": "docs: clarify dry-run modes and lookup behavior",
-        "url": "https://github.com/helm/helm-www/pull/2334",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "grafana/k6",
-        "title": "fix(browser): Interpolate intermediate mouse movement steps",
-        "url": "https://github.com/grafana/k6/pull/6638",
+        "repo": "open-telemetry/opentelemetry.io",
+        "title": "Add advice for reading and sending baggage",
+        "url": "https://github.com/open-telemetry/opentelemetry.io/pull/12513",
         "date": "2026-11-04"
       },
       {
@@ -1160,8 +1657,8 @@
       },
       {
         "repo": "elastic/kibana",
-        "title": "[Console] Preserve autocomplete context after comments",
-        "url": "https://github.com/elastic/kibana/pull/303070",
+        "title": "[Lens] Prefer saved data view references in API config",
+        "url": "https://github.com/elastic/kibana/pull/303052",
         "date": "2026-11-04"
       },
       {
@@ -1171,15 +1668,75 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "grafana/k6",
-        "title": "fix(browser): Invoke function init scripts without undefined args",
-        "url": "https://github.com/grafana/k6/pull/6636",
+        "repo": "open-telemetry/opentelemetry-collector",
+        "title": "[config/confighttp] Preserve the connection remote address",
+        "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16305",
         "date": "2026-11-04"
       },
       {
-        "repo": "GoogleChrome/lighthouse",
-        "title": "docs(readme): document the PageSpeed Insights API",
-        "url": "https://github.com/GoogleChrome/lighthouse/pull/17498",
+        "repo": "grafana/faro-web-sdk",
+        "title": "fix(web-sdk): split over-budget batches into keepalive requests on pagehide",
+        "url": "https://github.com/grafana/faro-web-sdk/pull/2366",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-statsd-exporter] Honor revision history limits",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7498",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-client-side",
+        "title": "semconv: migrate device namespace",
+        "url": "https://github.com/open-telemetry/semantic-conventions-client-side/pull/51",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[alertmanager-snmp-notifier] Fix trap template example",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7482",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "helm/helm-www",
+        "title": "docs: explain Helm 3 resource upgrade behavior",
+        "url": "https://github.com/helm/helm-www/pull/2342",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "prometheus/prometheus-mcp",
+        "title": "docs: update container examples for the Prometheus release",
+        "url": "https://github.com/prometheus/prometheus-mcp/pull/212",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-snmp-exporter] Fix README links",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7478",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "grafana/k6",
+        "title": "fix(browser): Interpolate intermediate mouse movement steps",
+        "url": "https://github.com/grafana/k6/pull/6638",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "TanStack/router",
+        "title": "docs(start): document links to server-only routes",
+        "url": "https://github.com/TanStack/router/pull/8865",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "grafana/k6",
+        "title": "fix(browser): Expose standard properties on rejected errors",
+        "url": "https://github.com/grafana/k6/pull/6633",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "nodejs/undici",
+        "title": "fix(fetch): record first interim response start in resource timing",
+        "url": "https://github.com/nodejs/undici/pull/6159",
         "date": "2026-11-04"
       },
       {
@@ -1189,21 +1746,57 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "elastic/kibana",
-        "title": "[Lens] Prefer saved data view references in API config",
-        "url": "https://github.com/elastic/kibana/pull/303052",
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-redis-exporter] Correct secret authentication instructions",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7480",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "TanStack/router",
+        "title": "docs(start): explain response helper scope during SSR",
+        "url": "https://github.com/TanStack/router/pull/8864",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "SigNoz/signoz",
+        "title": "perf(query-builder): omit default blocks from query URLs",
+        "url": "https://github.com/SigNoz/signoz/pull/13410",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "web-platform-tests/wpt",
+        "title": "Move LCP support assertions into test callbacks",
+        "url": "https://github.com/web-platform-tests/wpt/pull/64724",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "web-platform-tests/wpt",
+        "title": "Remove obsolete cross-origin LCP renderTime test",
+        "url": "https://github.com/web-platform-tests/wpt/pull/64722",
         "date": "2026-11-04"
       },
       {
         "repo": "GoogleChrome/lighthouse",
-        "title": "misc(ci): check root Markdown links in the weekly job",
-        "url": "https://github.com/GoogleChrome/lighthouse/pull/17497",
+        "title": "docs(readme): document the PageSpeed Insights API",
+        "url": "https://github.com/GoogleChrome/lighthouse/pull/17498",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "helm/helm-www",
+        "title": "docs: fix GnuPG 2 keyring examples in the provenance guide",
+        "url": "https://github.com/helm/helm-www/pull/2332",
         "date": "2026-11-04"
       },
       {
         "repo": "GoogleChrome/lighthouse",
         "title": "clients(viewer): export flow reports as HTML on demand",
         "url": "https://github.com/GoogleChrome/lighthouse/pull/17496",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "GoogleChrome/lighthouse",
+        "title": "misc(ci): check root Markdown links in the weekly job",
+        "url": "https://github.com/GoogleChrome/lighthouse/pull/17497",
         "date": "2026-11-04"
       },
       {
@@ -1220,26 +1813,44 @@
       },
       {
         "repo": "GoogleChrome/lighthouse",
-        "title": "core(navigation): suppress redirect warnings for error interstitials",
-        "url": "https://github.com/GoogleChrome/lighthouse/pull/17493",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "web-platform-tests/wpt",
-        "title": "Move LCP support assertions into test callbacks",
-        "url": "https://github.com/web-platform-tests/wpt/pull/64724",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "GoogleChrome/lighthouse",
         "title": "docs(config): show how to configure audit options",
         "url": "https://github.com/GoogleChrome/lighthouse/pull/17492",
         "date": "2026-11-04"
       },
       {
-        "repo": "elastic/kibana",
-        "title": "[SLO] Show APM source badges on the details page",
-        "url": "https://github.com/elastic/kibana/pull/303050",
+        "repo": "grafana/k6",
+        "title": "test(browser): cover option enum JSON serialization",
+        "url": "https://github.com/grafana/k6/pull/6632",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "helm/helm-www",
+        "title": "docs: update values tutorial for Helm 4",
+        "url": "https://github.com/helm/helm-www/pull/2336",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "GoogleChrome/lighthouse",
+        "title": "core(navigation): suppress redirect warnings for error interstitials",
+        "url": "https://github.com/GoogleChrome/lighthouse/pull/17493",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "helm/helm-www",
+        "title": "docs: use Helm 4 postrenderer plugin names in the advanced guide",
+        "url": "https://github.com/helm/helm-www/pull/2337",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "helm/helm-www",
+        "title": "docs: clarify dry-run modes and lookup behavior",
+        "url": "https://github.com/helm/helm-www/pull/2334",
+        "date": "2026-11-04"
+      },
+      {
+        "repo": "grafana/k6",
+        "title": "fix(browser): Invoke function init scripts without undefined args",
+        "url": "https://github.com/grafana/k6/pull/6636",
         "date": "2026-11-04"
       },
       {
@@ -1255,87 +1866,9 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "nodejs/node",
-        "title": "doc: point require.extensions users to customization hooks",
-        "url": "https://github.com/nodejs/node/pull/67243",
-        "date": "2026-11-04"
-      },
-      {
         "repo": "grafana/k6",
         "title": "fix(browser): Honor click modifiers and restore held keys",
         "url": "https://github.com/grafana/k6/pull/6634",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "TanStack/router",
-        "title": "docs(start): document links to server-only routes",
-        "url": "https://github.com/TanStack/router/pull/8865",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "helm/helm-www",
-        "title": "docs: fix GnuPG 2 keyring examples in the provenance guide",
-        "url": "https://github.com/helm/helm-www/pull/2332",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[alertmanager-snmp-notifier] Fix trap template example",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7482",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "web-platform-tests/wpt",
-        "title": "Remove obsolete cross-origin LCP renderTime test",
-        "url": "https://github.com/web-platform-tests/wpt/pull/64722",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "TanStack/router",
-        "title": "docs(start): explain response helper scope during SSR",
-        "url": "https://github.com/TanStack/router/pull/8864",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "grafana/k6",
-        "title": "fix(browser): Expose standard properties on rejected errors",
-        "url": "https://github.com/grafana/k6/pull/6633",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "SigNoz/signoz",
-        "title": "perf(query-builder): omit default blocks from query URLs",
-        "url": "https://github.com/SigNoz/signoz/pull/13410",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus/prometheus-mcp",
-        "title": "docs: update container examples for the Prometheus release",
-        "url": "https://github.com/prometheus/prometheus-mcp/pull/212",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "grafana/k6",
-        "title": "test(browser): cover option enum JSON serialization",
-        "url": "https://github.com/grafana/k6/pull/6632",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-redis-exporter] Correct secret authentication instructions",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7480",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-snmp-exporter] Fix README links",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7478",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "grafana/faro-web-sdk",
-        "title": "fix(web-sdk): split over-budget batches into keepalive requests on pagehide",
-        "url": "https://github.com/grafana/faro-web-sdk/pull/2366",
         "date": "2026-11-04"
       },
       {
@@ -1345,57 +1878,21 @@
         "date": "2026-11-04"
       },
       {
-        "repo": "open-telemetry/opentelemetry.io",
-        "title": "Add advice for reading and sending baggage",
-        "url": "https://github.com/open-telemetry/opentelemetry.io/pull/12513",
+        "repo": "gitlab-org/gitlab",
+        "title": "Lazy-load the GitLab version check apps",
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267747",
         "date": "2026-11-04"
       },
       {
-        "repo": "mdn/content",
-        "title": "Fix LayoutShiftAttribution examples",
-        "url": "https://github.com/mdn/content/pull/46372",
-        "date": "2026-11-04"
-      },
-      {
-        "repo": "grafana/faro-web-sdk",
-        "title": "feat(tracing): upgrade to OpenTelemetry JS SDK 3.0",
-        "url": "https://github.com/grafana/faro-web-sdk/pull/2364",
+        "repo": "open-telemetry/opentelemetry-js",
+        "title": "docs(sdk-node): document span limit environment aliases",
+        "url": "https://github.com/open-telemetry/opentelemetry-js/pull/7260",
         "date": "2026-11-03"
       },
       {
         "repo": "open-telemetry/opentelemetry-browser",
         "title": "feat(errors): add code location attributes to exception events",
         "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/551",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions-client-side",
-        "title": "semconv: clarify service worker start timing",
-        "url": "https://github.com/open-telemetry/semantic-conventions-client-side/pull/50",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "grafana/faro-web-sdk",
-        "title": "refactor(tracing): remove deep OpenTelemetry imports",
-        "url": "https://github.com/grafana/faro-web-sdk/pull/2363",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "WICG/layout-instability",
-        "title": "Update CLS explanation and example to use session windows",
-        "url": "https://github.com/WICG/layout-instability/pull/131",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions",
-        "title": "semconv: deprecate session and app in core",
-        "url": "https://github.com/open-telemetry/semantic-conventions/pull/4306",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "grafana/alloy",
-        "title": "feat: Add goroutine stack traces to support bundles",
-        "url": "https://github.com/grafana/alloy/pull/7629",
         "date": "2026-11-03"
       },
       {
@@ -1406,20 +1903,8 @@
       },
       {
         "repo": "grafana/faro-web-sdk",
-        "title": "feat(web-sdk): support custom web vitals target labels",
-        "url": "https://github.com/grafana/faro-web-sdk/pull/2361",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions-genai",
-        "title": "Keep MCP prompt variables on spans",
-        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/683",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-js",
-        "title": "docs(sdk-node): document span limit environment aliases",
-        "url": "https://github.com/open-telemetry/opentelemetry-js/pull/7260",
+        "title": "refactor(tracing): remove deep OpenTelemetry imports",
+        "url": "https://github.com/grafana/faro-web-sdk/pull/2363",
         "date": "2026-11-03"
       },
       {
@@ -1429,9 +1914,9 @@
         "date": "2026-11-03"
       },
       {
-        "repo": "open-telemetry/opentelemetry-js-contrib",
-        "title": "chore(instrumentation-user-interaction): deprecate legacy instrumentation",
-        "url": "https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3877",
+        "repo": "grafana/faro-web-sdk",
+        "title": "feat(web-sdk): support custom web vitals target labels",
+        "url": "https://github.com/grafana/faro-web-sdk/pull/2361",
         "date": "2026-11-03"
       },
       {
@@ -1441,28 +1926,28 @@
         "date": "2026-11-03"
       },
       {
+        "repo": "WICG/layout-instability",
+        "title": "Move the CLS calculation into a linked explainer",
+        "url": "https://github.com/WICG/layout-instability/pull/131",
+        "date": "2026-11-03"
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-client-side",
+        "title": "semconv: clarify service worker start timing",
+        "url": "https://github.com/open-telemetry/semantic-conventions-client-side/pull/50",
+        "date": "2026-11-03"
+      },
+      {
+        "repo": "grafana/faro-web-sdk",
+        "title": "feat(tracing): upgrade to OpenTelemetry JS SDK 3.0",
+        "url": "https://github.com/grafana/faro-web-sdk/pull/2364",
+        "date": "2026-11-03"
+      },
+      {
         "repo": "detailobsessed/awesome-devin",
         "title": "Add Desk Studio to community resources",
         "url": "https://github.com/detailobsessed/awesome-devin/pull/351",
         "date": "2026-11-03"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions-genai",
-        "title": "Update Groq reference token metrics",
-        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/680",
-        "date": "2026-11-03"
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions-genai",
-        "title": "Clarify finish reasons for caller-closed streams",
-        "url": "https://github.com/open-telemetry/semantic-conventions-genai/pull/678",
-        "date": "2026-11-02"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-demo",
-        "title": "feat(fraud-detection): record order and sales metrics",
-        "url": "https://github.com/open-telemetry/opentelemetry-demo/pull/4233",
-        "date": "2026-11-02"
       },
       {
         "repo": "grafana/alloy",
@@ -1472,20 +1957,14 @@
       },
       {
         "repo": "grafana/faro-web-sdk",
-        "title": "feat(web-sdk): record hard page load navigations",
-        "url": "https://github.com/grafana/faro-web-sdk/pull/2359",
-        "date": "2026-11-02"
-      },
-      {
-        "repo": "grafana/faro-web-sdk",
         "title": "refactor(tracing): move setup to sdk-trace",
         "url": "https://github.com/grafana/faro-web-sdk/pull/2358",
         "date": "2026-11-02"
       },
       {
-        "repo": "w3c/event-timing",
-        "title": "Explain how to compute INP from Event Timing",
-        "url": "https://github.com/w3c/event-timing/pull/175",
+        "repo": "grafana/faro-web-sdk",
+        "title": "feat(web-sdk): record hard page load navigations",
+        "url": "https://github.com/grafana/faro-web-sdk/pull/2359",
         "date": "2026-11-02"
       },
       {
@@ -1549,39 +2028,33 @@
         "date": "2026-10-20"
       },
       {
-        "repo": "open-telemetry/opentelemetry-collector",
-        "title": "[cmd/mdatagen] Require README status section markers",
-        "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16193",
-        "date": "2026-10-16"
-      },
-      {
-        "repo": "SigNoz/signoz",
-        "title": "fix(traces): preserve sub-millisecond waterfall timestamps",
-        "url": "https://github.com/SigNoz/signoz/pull/13156",
+        "repo": "open-telemetry/semantic-conventions",
+        "title": "[chore] Add a workflow for modifying conventions",
+        "url": "https://github.com/open-telemetry/semantic-conventions/pull/4213",
         "date": "2026-10-15"
       },
       {
-        "repo": "grafana/k6",
-        "title": "Check same-document navigation results",
-        "url": "https://github.com/grafana/k6/pull/6577",
+        "repo": "open-telemetry/opentelemetry-js-contrib",
+        "title": "docs(instrumentation-web-exception): add deprecation and migration instructions",
+        "url": "https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3832",
         "date": "2026-10-15"
       },
       {
-        "repo": "open-telemetry/opentelemetry-python-contrib",
-        "title": "opentelemetry-distro: test default exporter entry points",
-        "url": "https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5179",
+        "repo": "open-telemetry/opentelemetry-js",
+        "title": "fix(sdk-logs): wait for overlapping flushes",
+        "url": "https://github.com/open-telemetry/opentelemetry-js/pull/7210",
         "date": "2026-10-15"
       },
       {
-        "repo": "GoogleChrome/lighthouse",
-        "title": "core(hreflang): clarify relative URL failure message",
-        "url": "https://github.com/GoogleChrome/lighthouse/pull/17338",
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "fix(errors)!: normalize non-Error exception values",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/494",
         "date": "2026-10-15"
       },
       {
-        "repo": "bugsnag/bugsnag-js",
-        "title": "Preserve parentheses in stacktrace filenames",
-        "url": "https://github.com/bugsnag/bugsnag-js/pull/2839",
+        "repo": "open-telemetry/opentelemetry-browser",
+        "title": "fix(web-vitals): timestamp restored and prerendered navigation events",
+        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/492",
         "date": "2026-10-15"
       },
       {
@@ -1591,9 +2064,21 @@
         "date": "2026-10-15"
       },
       {
-        "repo": "appsignal/appsignal-javascript",
-        "title": "Add named exports for plugins",
-        "url": "https://github.com/appsignal/appsignal-javascript/pull/680",
+        "repo": "bugsnag/bugsnag-js",
+        "title": "Preserve parentheses in stacktrace filenames",
+        "url": "https://github.com/bugsnag/bugsnag-js/pull/2839",
+        "date": "2026-10-15"
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "title": "[prometheus-cloudwatch-exporter] Fix README links",
+        "url": "https://github.com/prometheus-community/helm-charts/pull/7376",
+        "date": "2026-10-15"
+      },
+      {
+        "repo": "GoogleChrome/lighthouse",
+        "title": "core(hreflang): clarify relative URL failure message",
+        "url": "https://github.com/GoogleChrome/lighthouse/pull/17338",
         "date": "2026-10-15"
       },
       {
@@ -1609,75 +2094,27 @@
         "date": "2026-10-15"
       },
       {
-        "repo": "web-platform-tests/wpt",
-        "title": "Event Timing: cover forwarded and nested synthetic events",
-        "url": "https://github.com/web-platform-tests/wpt/pull/63735",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry.io",
-        "title": "docs: add Web client-apps guide",
-        "url": "https://github.com/open-telemetry/opentelemetry.io/pull/12117",
-        "date": "2026-10-15"
-      },
-      {
         "repo": "micrometer-metrics/micrometer",
         "title": "Flush each unbuffered StatsD TCP metric",
         "url": "https://github.com/micrometer-metrics/micrometer/pull/8085",
         "date": "2026-10-15"
       },
       {
-        "repo": "remix-run/react-router",
-        "title": "fix(dev): allow React Refresh runtime in web workers",
-        "url": "https://github.com/remix-run/react-router/pull/15635",
+        "repo": "appsignal/appsignal-javascript",
+        "title": "Add named exports for plugins",
+        "url": "https://github.com/appsignal/appsignal-javascript/pull/680",
         "date": "2026-10-15"
       },
       {
-        "repo": "open-telemetry/semantic-conventions",
-        "title": "[chore] Add a workflow for modifying conventions",
-        "url": "https://github.com/open-telemetry/semantic-conventions/pull/4213",
+        "repo": "SigNoz/signoz",
+        "title": "fix(traces): preserve sub-millisecond waterfall timestamps",
+        "url": "https://github.com/SigNoz/signoz/pull/13156",
         "date": "2026-10-15"
       },
       {
-        "repo": "prometheus-community/helm-charts",
-        "title": "[prometheus-cloudwatch-exporter] Fix README links",
-        "url": "https://github.com/prometheus-community/helm-charts/pull/7376",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-js",
-        "title": "fix(sdk-logs): wait for overlapping flushes",
-        "url": "https://github.com/open-telemetry/opentelemetry-js/pull/7210",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-js-contrib",
-        "title": "chore(auto-instrumentations-web): soft-deprecate web metapackage",
-        "url": "https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3833",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-browser",
-        "title": "fix(errors)!: normalize non-Error exception values",
-        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/494",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-js-contrib",
-        "title": "docs(instrumentation-web-exception): add deprecation and migration instructions",
-        "url": "https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3832",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-browser",
-        "title": "fix(web-vitals): timestamp restored and prerendered navigation events",
-        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/492",
-        "date": "2026-10-15"
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-browser",
-        "title": "fix(instrumentation): preserve console Error details",
-        "url": "https://github.com/open-telemetry/opentelemetry-browser/pull/491",
+        "repo": "web-platform-tests/wpt",
+        "title": "Event Timing: cover forwarded and nested synthetic events",
+        "url": "https://github.com/web-platform-tests/wpt/pull/63735",
         "date": "2026-10-15"
       },
       {
@@ -1707,19 +2144,24 @@
     ],
     "byProject": [
       {
-        "repo": "prometheus-community/helm-charts",
-        "merged": 14,
-        "open": 8
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-ecosystem-explorer",
-        "merged": 12,
-        "open": 0
+        "repo": "gitlab-org/gitlab",
+        "merged": 31,
+        "open": 17
       },
       {
         "repo": "open-telemetry/opentelemetry-browser",
-        "merged": 11,
-        "open": 14
+        "merged": 15,
+        "open": 12
+      },
+      {
+        "repo": "prometheus-community/helm-charts",
+        "merged": 15,
+        "open": 6
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-ecosystem-explorer",
+        "merged": 14,
+        "open": 0
       },
       {
         "repo": "GoogleChrome/web-vitals",
@@ -1729,7 +2171,7 @@
       {
         "repo": "open-telemetry/semantic-conventions-conformance",
         "merged": 7,
-        "open": 0
+        "open": 1
       },
       {
         "repo": "PostHog/posthog-js",
@@ -1743,8 +2185,8 @@
       },
       {
         "repo": "elastic/kibana",
-        "merged": 4,
-        "open": 5
+        "merged": 5,
+        "open": 3
       },
       {
         "repo": "open-telemetry/opentelemetry-js",
@@ -1752,19 +2194,34 @@
         "open": 4
       },
       {
+        "repo": "mdn/content",
+        "merged": 4,
+        "open": 1
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-demo",
+        "merged": 4,
+        "open": 1
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions-genai",
+        "merged": 4,
+        "open": 0
+      },
+      {
         "repo": "helm/helm-www",
+        "merged": 3,
+        "open": 6
+      },
+      {
+        "repo": "grafana/k6",
         "merged": 3,
         "open": 5
       },
       {
-        "repo": "mdn/content",
+        "repo": "open-telemetry/opentelemetry.io",
         "merged": 3,
-        "open": 2
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-demo",
-        "merged": 3,
-        "open": 1
+        "open": 3
       },
       {
         "repo": "open-telemetry/opentelemetry-helm-charts",
@@ -1772,19 +2229,19 @@
         "open": 1
       },
       {
-        "repo": "grafana/k6",
-        "merged": 2,
-        "open": 6
-      },
-      {
-        "repo": "open-telemetry/opentelemetry.io",
-        "merged": 2,
-        "open": 3
-      },
-      {
         "repo": "open-telemetry/semantic-conventions-client-side",
         "merged": 2,
         "open": 3
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-js-contrib",
+        "merged": 2,
+        "open": 1
+      },
+      {
+        "repo": "open-telemetry/semantic-conventions",
+        "merged": 2,
+        "open": 1
       },
       {
         "repo": "vercel/next.js",
@@ -1797,14 +2254,14 @@
         "open": 0
       },
       {
+        "repo": "getsentry/sentry-javascript",
+        "merged": 2,
+        "open": 0
+      },
+      {
         "repo": "grafana/faro-web-sdk",
         "merged": 1,
         "open": 6
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions-genai",
-        "merged": 1,
-        "open": 4
       },
       {
         "repo": "microsoft/ApplicationInsights-JS",
@@ -1817,7 +2274,7 @@
         "open": 1
       },
       {
-        "repo": "getsentry/sentry-javascript",
+        "repo": "grafana/alloy",
         "merged": 1,
         "open": 1
       },
@@ -1827,9 +2284,29 @@
         "open": 1
       },
       {
+        "repo": "open-telemetry/opentelemetry-collector",
+        "merged": 1,
+        "open": 1
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-lambda",
+        "merged": 1,
+        "open": 1
+      },
+      {
         "repo": "TanStack/virtual",
         "merged": 1,
         "open": 1
+      },
+      {
+        "repo": "adityareddy.dev/expense-calculator",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "aws-observability/aws-otel-community",
+        "merged": 1,
+        "open": 0
       },
       {
         "repo": "elastic/apm-agent-rum-js",
@@ -1837,7 +2314,22 @@
         "open": 0
       },
       {
+        "repo": "gitlab-org/gitlab-services/design.gitlab.com",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "gitlab-org/ruby/gems/gitlab-glfm-markdown",
+        "merged": 1,
+        "open": 0
+      },
+      {
         "repo": "grafana/mimir",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "marcelscruz/dev-resources",
         "merged": 1,
         "open": 0
       },
@@ -1857,7 +2349,22 @@
         "open": 0
       },
       {
+        "repo": "nodejs/doc-kit",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "nodejs/node",
+        "merged": 1,
+        "open": 0
+      },
+      {
         "repo": "open-telemetry/opentelemetry-kotlin",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "open-telemetry/opentelemetry-python-contrib",
         "merged": 1,
         "open": 0
       },
@@ -1877,7 +2384,22 @@
         "open": 0
       },
       {
+        "repo": "remix-run/react-router",
+        "merged": 1,
+        "open": 0
+      },
+      {
         "repo": "visjs/vis-network",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "w3c/event-timing",
+        "merged": 1,
+        "open": 0
+      },
+      {
+        "repo": "w3c/largest-contentful-paint",
         "merged": 1,
         "open": 0
       },
@@ -1897,16 +2419,6 @@
         "open": 3
       },
       {
-        "repo": "open-telemetry/opentelemetry-js-contrib",
-        "merged": 0,
-        "open": 3
-      },
-      {
-        "repo": "open-telemetry/semantic-conventions",
-        "merged": 0,
-        "open": 3
-      },
-      {
         "repo": "aws-observability/aws-rum-web",
         "merged": 0,
         "open": 2
@@ -1917,12 +2429,7 @@
         "open": 2
       },
       {
-        "repo": "grafana/alloy",
-        "merged": 0,
-        "open": 2
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-collector",
+        "repo": "helm/helm",
         "merged": 0,
         "open": 2
       },
@@ -1952,17 +2459,12 @@
         "open": 1
       },
       {
+        "repo": "ashishps1/awesome-system-design-resources",
+        "merged": 0,
+        "open": 1
+      },
+      {
         "repo": "aws-observability/aws-otel-collector",
-        "merged": 0,
-        "open": 1
-      },
-      {
-        "repo": "aws-observability/aws-otel-community",
-        "merged": 0,
-        "open": 1
-      },
-      {
-        "repo": "aws-observability/aws-otel-js-instrumentation",
         "merged": 0,
         "open": 1
       },
@@ -1987,6 +2489,21 @@
         "open": 1
       },
       {
+        "repo": "donnemartin/system-design-primer",
+        "merged": 0,
+        "open": 1
+      },
+      {
+        "repo": "gitlab-org/gitlab-runner",
+        "merged": 0,
+        "open": 1
+      },
+      {
+        "repo": "gitlab-org/modelops/applied-ml/code-suggestions/ai-assist",
+        "merged": 0,
+        "open": 1
+      },
+      {
         "repo": "grafana/pyroscope",
         "merged": 0,
         "open": 1
@@ -1997,7 +2514,7 @@
         "open": 1
       },
       {
-        "repo": "helm/helm",
+        "repo": "harmenx/awesome-faang",
         "merged": 0,
         "open": 1
       },
@@ -2022,12 +2539,7 @@
         "open": 1
       },
       {
-        "repo": "nodejs/doc-kit",
-        "merged": 0,
-        "open": 1
-      },
-      {
-        "repo": "nodejs/node",
+        "repo": "mohllal/high-level-design-interview-prep",
         "merged": 0,
         "open": 1
       },
@@ -2037,12 +2549,7 @@
         "open": 1
       },
       {
-        "repo": "open-telemetry/opentelemetry-lambda",
-        "merged": 0,
-        "open": 1
-      },
-      {
-        "repo": "open-telemetry/opentelemetry-python-contrib",
+        "repo": "open-telemetry/opentelemetry-python",
         "merged": 0,
         "open": 1
       },
@@ -2053,11 +2560,6 @@
       },
       {
         "repo": "radix-ui/primitives",
-        "merged": 0,
-        "open": 1
-      },
-      {
-        "repo": "remix-run/react-router",
         "merged": 0,
         "open": 1
       },
@@ -2077,16 +2579,6 @@
         "open": 1
       },
       {
-        "repo": "w3c/event-timing",
-        "merged": 0,
-        "open": 1
-      },
-      {
-        "repo": "w3c/largest-contentful-paint",
-        "merged": 0,
-        "open": 1
-      },
-      {
         "repo": "WICG/layout-instability",
         "merged": 0,
         "open": 1
@@ -2100,11 +2592,60 @@
   },
   "articles": [
     {
+      "title": "I Built a React Tool to Trace Where a 464 ms Click Spent Its Time",
+      "summary": "How react-inp-blame joins Event Timing and Long Animation Frames to the React fiber tree to trace where a slow click spent its time. Featured in HackerNoon's Engineering newsletter and Tech Brief Podcast.",
+      "url": "https://hackernoon.com/i-built-a-react-tool-to-trace-where-a-464-ms-click-spent-its-time",
+      "date": "2026-11-26",
+      "status": "HackerNoon"
+    },
+    {
+      "title": "How I Traced a Missing Vercel AI SDK Duration Histogram",
+      "summary": "Debugging why OpenTelemetry GenAI duration histograms were missing in Vercel AI SDK telemetry spans.",
+      "url": "https://hackernoon.com/how-i-traced-a-missing-vercel-ai-sdk-duration-histogram",
+      "date": "2026-11-20",
+      "status": "HackerNoon"
+    },
+    {
+      "title": "I Sent 12 AI Shoppers Through a Broken Checkout, but Only One Bought Anything",
+      "summary": "Running persona-driven shoppers through a broken checkout flow and reading the telemetry to see where every session dropped off.",
+      "url": "https://hackernoon.com/i-sent-12-ai-shoppers-through-a-broken-checkout-but-only-one-bought-anything",
+      "date": "2026-11-19",
+      "status": "HackerNoon"
+    },
+    {
+      "title": "I Put a 42-Desk Design Studio Inside My Coding Agent",
+      "summary": "How Desk Studio routes roughs, polish and deterministic proof checks across model desks inside your existing coding agent. Featured as HackerNoon's Homepage Top Story Lede.",
+      "url": "https://hackernoon.com/i-put-a-42-desk-design-studio-inside-my-coding-agent",
+      "date": "2026-11-13",
+      "status": "HackerNoon"
+    },
+    {
+      "title": "There's a Judge for Algorithms. I Built One for System Design",
+      "summary": "Why drawing boxes on a whiteboard misses what actually breaks under traffic, and how System Designer simulates a 24-hour day and scores your architecture.",
+      "url": "https://dev.to/adityareddy_dev/i-ran-a-url-shortener-through-24-hours-of-traffic-2lg9",
+      "date": "2026-11-13",
+      "status": "DEV"
+    },
+    {
+      "title": "I Marked My Hero Image fetchpriority=\"high\" - The Browser Still Asked for It 1.5 Seconds Late",
+      "summary": "Loading one hero image seven ways on slow 4G: why a JS-injected image waited 1,708 ms despite fetchpriority=\"high\", and how one preload line moved discovery to 161 ms.",
+      "url": "https://hackernoon.com/i-marked-my-hero-image-fetchpriorityhigh-the-browser-still-asked-for-it-15-seconds-late",
+      "date": "2026-11-09",
+      "status": "HackerNoon"
+    },
+    {
       "title": "The pagehide listener that never ran",
       "summary": "I removed a pagehide listener that never ran during navigation. Moving it to window could have made logs flush too early and miss final web-vitals records.",
       "url": "https://dev.to/adityareddy_dev/the-pagehide-listener-that-never-ran-3k3e",
       "date": "2026-11-07",
       "status": "DEV"
+    },
+    {
+      "title": "A 400 ms click where React's render was not the problem",
+      "summary": "On react-inp-blame's demo sign-in page, almost none of a 400 ms click was React rendering. The click handler took about 399 ms, and the 81 ms render that followed does not count toward INP.",
+      "url": "https://adityareddy.hashnode.dev/a-400-ms-click-where-react-s-render-was-not-the-problem",
+      "date": "2026-11-04",
+      "status": "Hashnode"
     },
     {
       "title": "What broke when I moved Grafana Faro to OpenTelemetry JS 3.0",
@@ -2119,6 +2660,13 @@
       "url": "https://dev.to/adityareddy_dev/why-your-inp-can-fall-after-one-more-click-2p2k",
       "date": "2026-11-02",
       "status": "DEV"
+    },
+    {
+      "title": "The judge cannot see the margin: a paired ablation of a mechanical proof step in a model-run design pipeline",
+      "summary": "Preprint study with paired ablation dataset examining deterministic layout verification inside Desk Studio's design pipeline (DOI 10.5281/zenodo.23778627).",
+      "url": "https://doi.org/10.5281/zenodo.23778627",
+      "date": "2026-10-29",
+      "status": "Zenodo Preprint"
     },
     {
       "title": "How one Desk Studio job gets from roughs to sign-off",
@@ -2137,13 +2685,74 @@
   ],
   "judging": [
     {
+      "title": "Research Track Reviewer, ACM Web Conference 2027 (WWW 2027)",
+      "event": "ACM SIGWEB",
+      "date": "2026-11-10",
+      "summary": "Accepted the Research Track reviewer invitation and submitted reviews for four assigned research papers."
+    },
+    {
+      "title": "Artifact Evaluation Committee Member, PoPETs 2027",
+      "event": "Proceedings on Privacy Enhancing Technologies",
+      "date": "2026-11-12",
+      "summary": "Accepted invitation to evaluate research artifacts for PoPETs 2027."
+    },
+    {
+      "title": "Programme Committee Member, SE4All 2027",
+      "event": "Workshop on Software Engineering for All",
+      "date": "2026-11-24",
+      "summary": "Confirmed programme committee member reviewing software engineering research submissions."
+    },
+    {
+      "title": "Judge, DSH Hacks V2",
+      "event": "DeltaForge Hacks, NXT Horizon and STEMise",
+      "date": "2026-11-22",
+      "summary": "Completed evaluations of 20 student AI and healthcare projects across idea, implementation, design and presentation.",
+      "url": "https://dsh-hacks-v2.devpost.com/"
+    },
+    {
+      "title": "Judge, High School I/O 2026",
+      "event": "OHI/O, The Ohio State University",
+      "date": "2026-11-15",
+      "summary": "Judged Room 9 student hackathon teams and provided written technical feedback."
+    },
+    {
+      "title": "Judge, Kendor Build Day",
+      "event": "Kendor",
+      "date": "2026-11-10",
+      "summary": "Scored all eight assigned TypeScript projects across both hackathon challenges."
+    },
+    {
+      "title": "Evaluator, Congressional App Challenge",
+      "event": "Wisconsin 4th Congressional District",
+      "date": "2026-11-09",
+      "summary": "Evaluated and wrote technical feedback on student app submissions."
+    },
+    {
+      "title": "Application Reviewer, NCWIT Aspirations in Computing",
+      "event": "National Center for Women & Information Technology",
+      "date": "2026-11-07",
+      "summary": "Completed reviewer training and scored 12 high school award applications on the five-part rubric."
+    },
+    {
+      "title": "Reviewer, Computing Reviews",
+      "event": "ACM / ThinkLoud",
+      "date": "2026-11-06",
+      "summary": "Accepted as a technical reviewer for Computing Reviews."
+    },
+    {
       "title": "Judge, HackOHI/O 2026",
-      "event": "The Ohio State University's hackathon",
-      "place": "Columbus, OH",
+      "event": "The Ohio State University",
+      "place": "Columbus, OH (remote)",
       "date": "2026-10-25",
-      "summary": "I scored seven student teams on the event's six-part rubric.",
+      "summary": "Scored seven student teams on the event's six-part rubric.",
       "url": "https://hack.osu.edu/2026"
+    },
+    {
+      "title": "Technical Book Reviewer",
+      "event": "Manning Publications",
+      "date": "2026-10-13",
+      "summary": "Reviewed manuscript chapters for the Chief Review Editor between September and October 2026."
     }
   ],
-  "generated": "2026-11-13"
+  "generated": "2026-11-29"
 }

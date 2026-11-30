@@ -17,6 +17,10 @@ const PLAIN = new URL('../../plain.html', import.meta.url).href;
 const LINKS = [
   { key: 'github', label: 'GitHub', icon: 'code' },
   { key: 'linkedin', label: 'LinkedIn', icon: 'person' },
+  { key: 'hackernoon', label: 'HackerNoon', icon: 'article' },
+  { key: 'gitlab', label: 'GitLab', icon: 'code' },
+  { key: 'x', label: 'X', icon: 'globe' },
+  { key: 'scholar', label: 'Scholar', icon: 'medal' },
   { key: 'npm', label: 'npm', icon: 'box' },
   { key: 'site', label: 'Site', icon: 'globe' },
 ];
@@ -120,11 +124,12 @@ function resume(ctx) {
 
 // ---- contributions --------------------------------------------------------------
 
-function repoLink(repo) {
+function repoLink(repo, firstUrl = '') {
   const [owner, ...rest] = String(repo).split('/');
   const name = rest.join('/');
+  const host = String(firstUrl).startsWith('https://gitlab.com/') ? 'https://gitlab.com' : 'https://github.com';
   return out(
-    `https://github.com/${repo}`,
+    `${host}/${repo}`,
     { class: 'pr-repo' },
     name ? el('span', { class: 'pr-owner' }, `${owner}/`) : null,
     name ? el('wbr') : null,
@@ -176,7 +181,7 @@ function contributions(ctx) {
           el(
             'header',
             {},
-            repoLink(g.repo),
+            repoLink(g.repo, (g.merged[0] || g.open[0])?.url),
             el(
               'span',
               { class: 'pr-tally' },

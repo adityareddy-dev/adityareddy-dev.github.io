@@ -198,13 +198,25 @@ section.ed{padding:clamp(90px,13vh,160px) var(--pad);position:relative}
   border:1px solid rgba(255,255,255,.14);color:var(--dim);background:rgba(255,255,255,.03)}
 .chip.hot{background:rgba(102,184,255,.14);color:var(--glow);border-color:rgba(102,184,255,.4)}
 
+.rec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:8px}
+.rec-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);
+  border-radius:22px;padding:clamp(22px,3vw,30px);transition:border-color .2s,transform .2s}
+.rec-card:hover{border-color:rgba(102,184,255,.35);transform:translateY(-2px)}
+.rec-card .tag{font-size:11px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--glow);margin-bottom:10px}
+.rec-card h3{font-size:20px;font-weight:700;letter-spacing:-.012em;color:#fff;margin-bottom:10px;line-height:1.25}
+.rec-card p{color:var(--dim);font-size:15px;line-height:1.65}
+.rec-card a{color:#cfe6ff;text-decoration-color:rgba(102,184,255,.5);text-underline-offset:3px}
+.rec-card a:hover{color:#fff}
+
+.writing .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:740px){.rec-grid,.writing .cards{grid-template-columns:1fr}}
 .writing .card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);
-  border-radius:26px;padding:clamp(28px,4.5vw,54px);max-width:760px;
-  box-shadow:0 30px 80px rgba(0,0,0,.4)}
-.writing .tag{font-size:12px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;color:var(--glow)}
-.writing h3{font-size:clamp(22px,3.2vw,32px);font-weight:700;letter-spacing:-.015em;margin:14px 0 16px;line-height:1.25;color:#fff}
-.writing p{color:var(--dim);font-size:16px;line-height:1.7;max-width:58ch}
-.writing .card + .card{margin-top:22px}
+  border-radius:24px;padding:clamp(24px,3.2vw,34px);display:flex;flex-direction:column;
+  box-shadow:0 24px 64px rgba(0,0,0,.35);transition:border-color .2s,transform .2s}
+.writing .card:hover{border-color:rgba(102,184,255,.38);transform:translateY(-2px)}
+.writing .tag{font-size:11.5px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--glow)}
+.writing h3{font-size:clamp(19px,2.2vw,24px);font-weight:700;letter-spacing:-.015em;margin:12px 0 12px;line-height:1.28;color:#fff}
+.writing p{color:var(--dim);font-size:15px;line-height:1.66}
 .writing h3 a{text-decoration:none}
 .writing h3 a:hover{text-decoration:underline}
 
@@ -253,8 +265,14 @@ html.js .reveal.in{opacity:1;transform:none}
       "sameAs": [
         "https://github.com/adityareddy-dev",
         "https://www.linkedin.com/in/adityareddy-dev",
+        "https://hackernoon.com/u/adityareddy_dev",
+        "https://gitlab.com/adityareddy.dev",
         "https://dev.to/adityareddy_dev",
+        "https://adityareddy.hashnode.dev",
+        "https://medium.com/@adityareddy.dev",
         "https://x.com/adityareddydev",
+        "https://scholar.google.com/citations?user=eOsQZAwAAAAJ",
+        "https://orcid.org/0009-0001-3891-6546",
         "https://gravatar.com/adityareddydev",
         "https://www.npmjs.com/~adityareddy1231"
       ],
@@ -289,9 +307,10 @@ html.js .reveal.in{opacity:1;transform:none}
   <div class="links">
     <a href="#about">About</a>
     <a href="#career" class="hide-sm">Career</a>
-    <a href="#desk-studio" class="hide-sm">Desk Studio</a>
-    <a href="#system-designer" class="hide-sm">System Designer</a>
+    <a href="#open-source" class="hide-sm">Open source</a>
+    <a href="#recognition" class="hide-sm">Recognition</a>
     <a href="#writing" class="hide-sm">Writing</a>
+    <a href="/game/plain">Resume</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -437,11 +456,10 @@ html.js .reveal.in{opacity:1;transform:none}
   <div class="wrap reveal">
     <div class="eyebrow">Open source</div>
     <h2 class="dh" style="margin-bottom:30px">Browser performance and OpenTelemetry.</h2>
-    <p class="lead">I'm an <a href="https://github.com/open-telemetry/community/issues/3758">OpenTelemetry organization member</a> and an <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/549">approver for OpenTelemetry Browser</a>, where I <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/557#pullrequestreview-5832081712">review changes</a>. I replaced the demo's Python recommendation service with Java on Spring Boot 4. The <a href="https://github.com/open-telemetry/opentelemetry-demo/pull/3966">service</a> and <a href="https://github.com/open-telemetry/opentelemetry.io/pull/11667">docs</a> both merged. I've also had changes merged into <a href="https://github.com/GoogleChrome/web-vitals/pull/822">web-vitals</a>, <a href="https://github.com/PostHog/posthog-js/pull/5546">PostHog</a>, <a href="https://github.com/vercel/next.js/pull/99375">Next.js</a> and the <a href="https://github.com/prometheus-community/helm-charts/pull/7490">Prometheus Helm charts</a>.</p>
-    <p class="lead">OpenTelemetry Browser's <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/554">November 11 release</a> shipped <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/540">my fix</a> that times events from each entry's start time. I reviewed and approved the <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/552">new browser-api package</a> it introduced.</p>
-    <p class="lead">Google's Firebase JS SDK <a href="https://github.com/firebase/firebase-js-sdk/tree/main/packages/crashlytics">started depending on OpenTelemetry Browser</a> on November 2 through Crashlytics, and weekly downloads of <a href="https://www.npmjs.com/package/@opentelemetry/browser-instrumentation">browser-instrumentation</a> jumped to 840,000. I tracked the jump down to Firebase, 814k of it was their pinned 0.6.0. At the November 12 Browser SIG, Chris Chestnut from Firebase presented the Crashlytics launch, installs included. They're doing their own move to OpenTelemetry JS 3.0 though, so I closed <a href="https://github.com/firebase/firebase-js-sdk/pull/10612">my upgrade PR</a>.</p>
-    <p class="lead">On the Grafana side, <a href="https://github.com/grafana/mimir/pull/17189">my Mimir mixin change</a> in Jsonnet merged, so did two k6 browser fixes in Go and <a href="https://github.com/grafana/faro-web-sdk/pull/2362">text masking for Faro's session replay</a>. <a href="https://github.com/grafana/alloy/pull/7618">Two Alloy changes in Go</a> are still in review.</p>
-    <p class="lead">I also build <a href="https://github.com/adityareddy-dev/react-inp-blame">react-inp-blame</a> for React interaction attribution, <a href="https://github.com/adityareddy-dev/otel-js-upgrade">otel-js-upgrade</a> for previewing the OpenTelemetry JavaScript SDK 3 migration, and <a href="https://github.com/adityareddy-dev/otel-zoneless-context">otel-zoneless-context</a> for restoring context across native await in code rewritten by its plugin.</p>
+    <p class="lead">My open source work is personal and done on my own time. I'm an <a href="https://github.com/open-telemetry/community/issues/3758">OpenTelemetry organization member</a> and an <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/549">approver for OpenTelemetry Browser</a>, where I <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/557#pullrequestreview-5832081712">review and approve pull requests</a>. Across GitHub and GitLab I have over 175 merged pull and merge requests, including 70 in OpenTelemetry and 34 in <a href="https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=merged&author_username=adityareddy.dev">GitLab</a> (Level 3 Contributor).</p>
+    <p class="lead">Highlights include replacing the OpenTelemetry Demo's Python recommendation service with Java on Spring Boot 4 (<a href="https://github.com/open-telemetry/opentelemetry-demo/pull/3966">service</a> and <a href="https://github.com/open-telemetry/opentelemetry.io/pull/11667">docs</a>), OpenTelemetry Browser's <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/564">server trace join on page load</a>, <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/447">Safari 17 startup fix</a> and <a href="https://github.com/open-telemetry/opentelemetry-browser/pull/540">entry start-time fix</a>, plus the <a href="https://github.com/w3c/event-timing/pull/175">INP computation section</a> in the W3C Event Timing spec.</p>
+    <p class="lead">Outside OpenTelemetry I have merged changes across Grafana (<a href="https://github.com/grafana/alloy/pull/7629">Alloy</a>, <a href="https://github.com/grafana/mimir/pull/17189">Mimir</a>, <a href="https://github.com/grafana/k6/pull/6635">k6</a> and <a href="https://github.com/grafana/faro-web-sdk/pull/2362">Faro</a>), <a href="https://github.com/prometheus-community/helm-charts/pulls?q=is%3Apr+author%3Aadityareddy-dev+is%3Amerged">Prometheus community Helm charts</a>, <a href="https://github.com/GoogleChrome/web-vitals/pull/822">Google's web-vitals</a>, <a href="https://github.com/elastic/kibana/pull/303070">Elastic Kibana</a>, <a href="https://github.com/PostHog/posthog-js/pull/5546">PostHog</a>, <a href="https://github.com/nodejs/node/pull/67243">Node.js</a>, <a href="https://github.com/remix-run/react-router/pull/15635">React Router</a> and <a href="https://github.com/vercel/next.js/pull/99375">Next.js</a>.</p>
+    <p class="lead">I also maintain <a href="https://github.com/adityareddy-dev/react-inp-blame">react-inp-blame</a> for React interaction attribution, <a href="https://github.com/adityareddy-dev/otel-js-upgrade">otel-js-upgrade</a> for OpenTelemetry JavaScript migrations (listed in o11y.news), <a href="https://github.com/adityareddy-dev/otel-cluster-metrics">otel-cluster-metrics</a> for Node.js cluster Prometheus metrics, and <a href="https://github.com/adityareddy-dev/otel-zoneless-context">otel-zoneless-context</a>.</p>
   </div>
 </section>
 
@@ -461,41 +479,107 @@ html.js .reveal.in{opacity:1;transform:none}
   </div>
 </section>
 
+<section class="ed" id="recognition">
+  <div class="wrap reveal">
+    <div class="eyebrow">Recognition &amp; Security</div>
+    <h2 class="dh" style="margin-bottom:30px">Credentials, advisories and peer review.</h2>
+    <div class="rec-grid">
+      <div class="rec-card">
+        <div class="tag">Membership &amp; Credentials</div>
+        <h3>IEEE Senior Member &amp; OTCA</h3>
+        <p>Elevated to IEEE Senior Member on November 24, 2026. OpenTelemetry Certified Associate (OTCA), Linux Foundation LFC102 badge holder, and unaffiliated participant in the W3C Web Platform Incubator Community Group (WICG).</p>
+      </div>
+      <div class="rec-card">
+        <div class="tag">Security Research</div>
+        <h3>3 published security advisories</h3>
+        <p>Credited as reporter on <a href="https://github.com/open-telemetry/opentelemetry-js/security/advisories/GHSA-qmwq-c476-x7q2">GHSA-qmwq-c476-x7q2</a> (OpenTelemetry JS) and two OpenReplay advisories: <a href="https://github.com/openreplay/openreplay/security/advisories/GHSA-vpwr-vg4j-qx73">GHSA-vpwr-vg4j-qx73</a> (critical) and <a href="https://github.com/openreplay/openreplay/security/advisories/GHSA-jr4f-2fpr-j3pj">GHSA-jr4f-2fpr-j3pj</a>.</p>
+      </div>
+      <div class="rec-card">
+        <div class="tag">Editorial Recognition</div>
+        <h3>HackerNoon Top Writer</h3>
+        <p>Ranked #9 Top Writer in Engineering (November 23, 2026) and #2 in AI and ML (November 16, 2026). Desk Studio led the HackerNoon homepage, and my react-inp-blame write-up landed on the HackerNoon Tech Brief Podcast.</p>
+      </div>
+      <div class="rec-card">
+        <div class="tag">Peer Review &amp; Judging</div>
+        <h3>Conferences, books and hackathons</h3>
+        <p>Reviewer for ACM Web Conference 2027 (WWW 2027, four papers), PoPETs 2027 Artifact Evaluation Committee, SE4All 2027 Programme Committee, Computing Reviews and Manning Publications. Completed judging for HackOHI/O 2026, Kendor Build Day, High School I/O 2026, DSH Hacks V2 (20 projects), NCWIT Aspirations in Computing and the Congressional App Challenge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="ed writing" id="writing">
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow">Writing</div>
       <h2 class="dh" style="margin-bottom:34px">Proof over opinion.</h2>
     </div>
-    <div class="card reveal">
-      <div class="tag">DEV · November 7, 2026</div>
-      <h3><a href="https://dev.to/adityareddy_dev/the-pagehide-listener-that-never-ran-3k3e">The pagehide listener that never ran</a></h3>
-      <p>I removed a pagehide listener that never ran during navigation. Moving it to window could have made logs flush too early and miss final web-vitals records.</p>
-    </div>
-    <div class="card reveal">
-      <div class="tag">DEV · November 4, 2026</div>
-      <h3><a href="https://dev.to/adityareddy_dev/what-broke-when-i-moved-grafana-faro-to-opentelemetry-js-30-imb">What broke when I moved Grafana Faro to OpenTelemetry JS 3.0</a></h3>
-      <p>While preparing Grafana Faro's OpenTelemetry JS 3.0 upgrade, I found a blocked deep import and tests running the Node build. Disabled XHR instrumentation was still creating spans too.</p>
-    </div>
-    <div class="card reveal">
-      <div class="tag">Hashnode · November 4, 2026</div>
-      <h3><a href="https://adityareddy.hashnode.dev/a-400-ms-click-where-react-s-render-was-not-the-problem">A 400 ms click where React's render was not the problem</a></h3>
-      <p>I built react-inp-blame, and on its demo sign-in page almost none of a 400 ms click was React rendering. The click handler took about 399 ms, and the 81 ms render that came later does not count toward INP.</p>
-    </div>
-    <div class="card reveal">
-      <div class="tag">DEV · November 2, 2026</div>
-      <h3><a href="https://dev.to/adityareddy_dev/why-your-inp-can-fall-after-one-more-click-2p2k">Why your INP can fall after one more click</a></h3>
-      <p>A fast click can lower a page's INP without fixing its slowest interaction. I explain what changes at interaction 50, and why a late observer can miss earlier fast events.</p>
-    </div>
-    <div class="card reveal">
-      <div class="tag">DEV · October 20, 2026</div>
-      <h3><a href="https://dev.to/adityareddy_dev/how-one-desk-studio-job-gets-from-roughs-to-sign-off-4h22">How one Desk Studio job gets from roughs to sign-off</a></h3>
-      <p>The studio's own launch card, followed from three roughs through the pick, three polish rounds, proof and sign-off, with the saved scores and what it cost.</p>
-    </div>
-    <div class="card reveal">
-      <div class="tag">DEV · October 2, 2026</div>
-      <h3><a href="https://dev.to/adityareddy_dev/why-the-opentelemetry-browser-sdk-wouldnt-start-on-safari-17-55j5">Why the OpenTelemetry browser SDK wouldn't start on Safari 17</a></h3>
-      <p>One call to URL.parse kept the SDK from starting on Safari 17 and on Chrome and Firefox older than 126. The fix, how I tested it without an old browser, and why lint let it through.</p>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="tag">HackerNoon · November 26, 2026</div>
+        <h3><a href="https://hackernoon.com/i-built-a-react-tool-to-trace-where-a-464-ms-click-spent-its-time">I Built a React Tool to Trace Where a 464 ms Click Spent Its Time</a></h3>
+        <p>Joining browser Event Timing and Long Animation Frames to React's fiber tree to see where a slow click spent its time. Featured in HackerNoon's Engineering newsletter and Tech Brief Podcast.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">HackerNoon · November 20, 2026</div>
+        <h3><a href="https://hackernoon.com/how-i-traced-a-missing-vercel-ai-sdk-duration-histogram">How I Traced a Missing Vercel AI SDK Duration Histogram</a></h3>
+        <p>Tracing why OpenTelemetry GenAI duration histograms were missing from Vercel AI SDK telemetry and what conformance checks caught.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">HackerNoon · November 19, 2026</div>
+        <h3><a href="https://hackernoon.com/i-sent-12-ai-shoppers-through-a-broken-checkout-but-only-one-bought-anything">I Sent 12 AI Shoppers Through a Broken Checkout, but Only One Bought Anything</a></h3>
+        <p>Running persona-driven shoppers through a broken checkout flow and using OpenTelemetry spans to locate where each session gave up.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">HackerNoon · November 13, 2026</div>
+        <h3><a href="https://hackernoon.com/i-put-a-42-desk-design-studio-inside-my-coding-agent">I Put a 42-Desk Design Studio Inside My Coding Agent</a></h3>
+        <p>Routing roughs, polish and deterministic proof checks across model desks inside a coding agent. Featured as HackerNoon's Homepage Top Story Lede.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">DEV · November 13, 2026</div>
+        <h3><a href="https://dev.to/adityareddy_dev/i-ran-a-url-shortener-through-24-hours-of-traffic-2lg9">There's a Judge for Algorithms. I Built One for System Design</a></h3>
+        <p>Why drawing boxes on a whiteboard never shows what breaks under load, and how System Designer runs 24 hours of simulated traffic against what you draw.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">HackerNoon · November 9, 2026</div>
+        <h3><a href="https://hackernoon.com/i-marked-my-hero-image-fetchpriorityhigh-the-browser-still-asked-for-it-15-seconds-late">I Marked My Hero Image fetchpriority="high" - The Browser Still Asked for It 1.5 Seconds Late</a></h3>
+        <p>Testing one hero image seven ways on slow 4G: why a JS-injected image waited 1,708 ms despite fetchpriority="high", and how one preload line moved discovery to 161 ms.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">DEV · November 7, 2026</div>
+        <h3><a href="https://dev.to/adityareddy_dev/the-pagehide-listener-that-never-ran-3k3e">The pagehide listener that never ran</a></h3>
+        <p>I removed a pagehide listener that never ran during navigation. Moving it to window could have made logs flush too early and miss final web-vitals records.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">Hashnode · November 4, 2026</div>
+        <h3><a href="https://adityareddy.hashnode.dev/a-400-ms-click-where-react-s-render-was-not-the-problem">A 400 ms click where React's render was not the problem</a></h3>
+        <p>On react-inp-blame's demo sign-in page almost none of a 400 ms click was React rendering. The click handler took about 399 ms, and the 81 ms render that came later does not count toward INP.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">DEV · November 4, 2026</div>
+        <h3><a href="https://dev.to/adityareddy_dev/what-broke-when-i-moved-grafana-faro-to-opentelemetry-js-30-imb">What broke when I moved Grafana Faro to OpenTelemetry JS 3.0</a></h3>
+        <p>While preparing Grafana Faro's OpenTelemetry JS 3.0 upgrade, I found a blocked deep import and tests running the Node build. Disabled XHR instrumentation was still creating spans too.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">DEV · November 2, 2026</div>
+        <h3><a href="https://dev.to/adityareddy_dev/why-your-inp-can-fall-after-one-more-click-2p2k">Why your INP can fall after one more click</a></h3>
+        <p>A fast click can lower a page's INP without fixing its slowest interaction. I explain what changes at interaction 50, and why a late observer can miss earlier fast events.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">Zenodo Preprint · October 29, 2026</div>
+        <h3><a href="https://doi.org/10.5281/zenodo.23778627">The judge cannot see the margin</a></h3>
+        <p>A paired ablation study of a mechanical proof step in a model-run design pipeline, with public dataset and reproducible artifacts (DOI 10.5281/zenodo.23778627).</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">DEV · October 20, 2026</div>
+        <h3><a href="https://dev.to/adityareddy_dev/how-one-desk-studio-job-gets-from-roughs-to-sign-off-4h22">How one Desk Studio job gets from roughs to sign-off</a></h3>
+        <p>The studio's own launch card, followed from three roughs through the pick, three polish rounds, proof and sign-off, with the saved scores and what it cost.</p>
+      </div>
+      <div class="card reveal">
+        <div class="tag">DEV · October 2, 2026</div>
+        <h3><a href="https://dev.to/adityareddy_dev/why-the-opentelemetry-browser-sdk-wouldnt-start-on-safari-17-55j5">Why the OpenTelemetry browser SDK wouldn't start on Safari 17</a></h3>
+        <p>One call to URL.parse kept the SDK from starting on Safari 17 and on Chrome and Firefox older than 126. The fix, how I tested it without an old browser, and why lint let it through.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -503,11 +587,15 @@ html.js .reveal.in{opacity:1;transform:none}
 <section class="ed contact" id="contact">
   <div class="wrap reveal">
     <h2>Say hello.</h2>
-    <p>Milwaukee, Wisconsin. Open to good conversations about frontend, observability and platforms.</p>
+    <p>Milwaukee, Wisconsin. Open to good conversations about frontend, observability, talks and reviewing.</p>
     <div class="row">
       <a class="btn primary" href="mailto:adityareddy.dev@gmail.com">Email me</a>
       <a class="btn ghost" href="https://github.com/adityareddy-dev">GitHub</a>
-      <a class="btn ghost" href="https://linkedin.com/in/adityareddy-dev">LinkedIn</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/adityareddy-dev">LinkedIn</a>
+      <a class="btn ghost" href="https://hackernoon.com/u/adityareddy_dev">HackerNoon</a>
+      <a class="btn ghost" href="https://gitlab.com/adityareddy.dev">GitLab</a>
+      <a class="btn ghost" href="https://x.com/adityareddydev">X</a>
+      <a class="btn ghost" href="/game/plain">Plain resume</a>
     </div>
   </div>
 </section>

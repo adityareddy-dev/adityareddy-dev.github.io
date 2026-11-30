@@ -51,8 +51,14 @@
       "sameAs": [
         "https://github.com/adityareddy-dev",
         "https://www.linkedin.com/in/adityareddy-dev",
+        "https://hackernoon.com/u/adityareddy_dev",
+        "https://gitlab.com/adityareddy.dev",
         "https://dev.to/adityareddy_dev",
+        "https://adityareddy.hashnode.dev",
+        "https://medium.com/@adityareddy.dev",
         "https://x.com/adityareddydev",
+        "https://scholar.google.com/citations?user=eOsQZAwAAAAJ",
+        "https://orcid.org/0009-0001-3891-6546",
         "https://gravatar.com/adityareddydev",
         "https://www.npmjs.com/~adityareddy1231"
       ],
@@ -149,6 +155,9 @@
     firstPublished: 'First published',
     githubStars: 'GitHub stars',
     mergedPullRequests: 'Pull requests merged in the repo',
+    problems: 'Problems',
+    industries: 'Industries',
+    lessons: 'Lessons',
     dependencies: 'Dependencies',
     license: 'License',
   };
@@ -163,7 +172,7 @@
       'nav.links',
       { 'aria-label': 'Contact and profiles' },
       p.email ? h('a', { href: `mailto:${p.email}` }, p.email) : null,
-      ['site', 'github', 'linkedin', 'npm'].filter((key) => links[key]).map((key) => out(links[key], bare(links[key]))),
+      ['site', 'github', 'linkedin', 'hackernoon', 'gitlab', 'x', 'scholar', 'npm'].filter((key) => links[key]).map((key) => out(links[key], key === 'scholar' ? 'Google Scholar' : bare(links[key]))),
     ),
   );
   hero.querySelector('img').addEventListener('error', (e) => e.target.remove());
@@ -186,13 +195,19 @@
   const groups = [...repos].filter(([, g]) => g.merged.length + g.open.length);
   const mergedCount = list(contrib.merged).length;
   const openCount = list(contrib.open).length;
+  const prRef = (url) => {
+    const gl = /\/merge_requests\/(\d+)/.exec(url || '');
+    if (gl) return `!${gl[1]}`;
+    const gh = /\/pull\/(\d+)/.exec(url || '');
+    return gh ? `#${gh[1]}` : '';
+  };
   const prRow = (pr, state) =>
     h(
       'li.pr',
       {},
       h(`span.pr-state.${state}`, {}, state === 'merged' ? 'Merged' : 'Open'),
       pr.url ? out(pr.url, pr.title || pr.url) : h('span', {}, pr.title || ''),
-      h('span.pr-meta', {}, [(/\/pull\/(\d+)/.exec(pr.url || '') || [])[1] ? `#${/\/pull\/(\d+)/.exec(pr.url)[1]}` : '', day(pr.date)].filter(Boolean).join(' · ')),
+      h('span.pr-meta', {}, [prRef(pr.url), day(pr.date)].filter(Boolean).join(' · ')),
     );
 
   const parts = [
@@ -264,24 +279,22 @@
       'Open source',
       groups.length
         ? [
-            h(
-              'p.counts',
-              {},
-              `Pull requests to other people's projects. ${mergedCount} merged and ${openCount} open, across ${groups.length} ${groups.length === 1 ? 'project' : 'projects'}.`,
-            ),
-            groups.map(([key, g]) =>
-              h(
+              h('p.counts', {}, `Pull and merge requests to other people's projects across GitHub and GitLab. ${mergedCount} merged and ${openCount} open, across ${groups.length} ${groups.length === 1 ? 'project' : 'projects'}.`),
+            groups.map(([key, g]) => {
+              const firstUrl = (g.merged[0] || g.open[0])?.url || '';
+              const host = firstUrl.startsWith('https://gitlab.com/') ? 'https://gitlab.com' : 'https://github.com';
+              return h(
                 'section.repo',
                 {},
                 h(
                   'div.repo-top',
                   {},
-                  h('h3', {}, out(`https://github.com/${key}`, key)),
+                  h('h3', {}, out(`${host}/${key}`, key)),
                   h('span.repo-count', {}, [g.merged.length ? `${g.merged.length} merged` : '', g.open.length ? `${g.open.length} open` : ''].filter(Boolean).join(', ')),
                 ),
                 h('ul', {}, g.merged.map((pr) => prRow(pr, 'merged')), g.open.map((pr) => prRow(pr, 'open'))),
-              ),
-            ),
+              );
+            }),
           ]
         : empty('No public pull requests to list yet.', 'When one goes up, it shows here with a link.'),
       groups.length > 0,
