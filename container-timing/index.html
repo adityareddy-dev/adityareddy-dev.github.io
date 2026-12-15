@@ -1,0 +1,130 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Container Timing and a second paint of the same text</title>
+<style>
+  body { margin: 0; color: black; background: white; font: 14px system-ui; }
+  main { display: flex; width: 560px; }
+  section { position: relative; width: 140px; height: 192px; }
+  section div { position: absolute; left: 8px; font: 24px/32px monospace; }
+  pre { margin: 8px; }
+</style>
+<main></main>
+<pre>Keep this tab visible without clicking or scrolling.</pre>
+<script>
+'use strict';
+const cases = ['unchanged', 'move', 'reattach', 'fresh'];
+const frame = () => new Promise(resolve => requestAnimationFrame(resolve));
+function block(id, y) {
+  const el = document.createElement('div');
+  el.id = id;
+  el.textContent = 'XXXXXX';
+  el.style.top = y + 'px';
+  return el;
+}
+
+async function experiment() {
+  const support = {
+    observer: PerformanceObserver.supportedEntryTypes.includes('container'),
+    interface: 'PerformanceContainerTiming' in window,
+    attribute: 'containerTiming' in HTMLElement.prototype
+  };
+  if (!support.observer) return {support};
+  const roots = {};
+  const originals = {};
+  const mutations = {};
+  const steps = {};
+  let entries = [];
+  function collect(records) {
+    for (const e of records) {
+      const rect = e.intersectionRect;
+      entries.push({
+        root: e.rootElement === roots[e.identifier] ? e.identifier : null,
+        size: e.size, time: e.startTime,
+        element: (e.lastPaintedElement ?? e.largestNewElementPaint?.element)?.id,
+        bounds: rect && [rect.x, rect.y, rect.width, rect.height]
+      });
+    }
+  }
+  const observer = new PerformanceObserver(list => collect(list.getEntries()));
+  observer.observe({type: 'container'});
+
+  // Require a positive paint from the same update. Never classify a timeout as silence.
+  async function finish(step, required) {
+    const start = performance.now();
+    while (!required.every(id => entries.some(e => e.root === id))) {
+      if (performance.now() - start > 4000) throw Error('Missing control at ' + step);
+      await frame();
+    }
+    await frame();
+    await frame();
+    if (window.capture && (step === 'initial' || step === 'action')) await window.capture(step);
+    collect(observer.takeRecords());
+    if (entries.some(e => !e.root)) throw Error('Unexpected root at ' + step);
+    steps[step] = entries;
+    entries = [];
+  }
+
+  try {
+    for (const id of cases) {
+      const root = roots[id] = document.createElement('section');
+      root.setAttribute('containertiming', id);
+      const el = block(id, 8);
+      originals[id] = {el, text: el.firstChild};
+      root.append(el);
+      document.querySelector('main').append(root);
+    }
+    await finish('initial', cases);
+    const watch = new MutationObserver(() => {});
+    for (const id of cases) {
+      mutations[id] = {beforeY: originals[id].el.getBoundingClientRect().y};
+      watch.observe(roots[id], {childList: true, subtree: true});
+    }
+
+    originals.move.el.style.top = '72px';
+    const same = originals.reattach.el;
+    same.remove();
+    same.style.top = '72px';
+    roots.reattach.append(same);
+    originals.fresh.el.replaceWith(block('replacement', 72));
+
+    const records = watch.takeRecords();
+    watch.disconnect();
+    for (const id of cases) {
+      const root = roots[id];
+      const item = root.firstElementChild;
+      const box = item.getBoundingClientRect();
+      Object.assign(mutations[id], {
+        sameElement: item === originals[id].el, sameText: item.firstChild === originals[id].text,
+        removals: records.filter(r => r.target === root).reduce((n, r) => n + r.removedNodes.length, 0),
+        box: [box.x, box.y, box.width, box.height]
+      });
+    }
+    await finish('action', ['fresh']);
+    // A fresh block at exactly the destination reveals whether it is already counted.
+    for (const id of cases) roots[id].firstElementChild.replaceWith(block(id + '-probe', 72));
+    await finish('probe', ['unchanged']);
+    // All four roots must still report growth in a third, disjoint row.
+    for (const id of cases) roots[id].append(block(id + '-end', 136));
+    await finish('end', cases);
+    return {support, mutations, steps};
+  } finally {
+    observer.disconnect();
+  }
+}
+window.result = experiment();
+const output = document.querySelector('pre');
+result.then(({support, steps}) => {
+  if (!steps) {
+    output.textContent = 'Container Timing unavailable. ' + JSON.stringify(support);
+    return;
+  }
+  const lines = ['Cumulative size in CSS px² per entry. A dash means no entry.',
+                 '            ' + cases.map(id => id.padStart(12)).join('')];
+  for (const [step, events] of Object.entries(steps)) {
+    lines.push(step.padEnd(12) + cases.map(id =>
+      (events.filter(e => e.root === id).map(e => e.size).join(',') || '-').padStart(12)
+    ).join(''));
+  }
+  output.textContent = lines.join('\n');
+}, error => { output.textContent = String(error); });
+</script>
