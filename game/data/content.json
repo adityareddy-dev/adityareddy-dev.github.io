@@ -3188,11 +3188,11 @@
       "status": "DEV"
     },
     {
-      "title": "The judge cannot see the margin: a paired ablation of a mechanical proof step in a model-run design pipeline",
-      "summary": "Preprint study with paired ablation dataset examining deterministic layout verification inside Desk Studio's design pipeline (DOI 10.5281/zenodo.23778627).",
+      "title": "Rendered-Artifact Checks in a Vision-Judged Design Agent: A Paired Ablation",
+      "summary": "Accepted at AGENTVERIFY 2027 (ICSE 2027 Workshop, IEEE CPS, April 2027). Paired 60-job ablation showing vision-judged design sign-offs fail hidden DOM/render audits 17/17 times without deterministic checks vs. 0/17 with them, at lower cost and unchanged visual quality. Extended 18-page preprint on Zenodo (DOI 10.5281/zenodo.23778627).",
       "url": "https://doi.org/10.5281/zenodo.23778627",
       "date": "2026-10-29",
-      "status": "Zenodo Preprint"
+      "status": "AGENTVERIFY 2027 (ICSE 2027)"
     },
     {
       "title": "How one Desk Studio job gets from roughs to sign-off",
